@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/browser_profile/
+data/session.json
+data/tokens.json
+data/raw_user_data.xml
+data/pages/
+data/*.db
+.DS_Store
+
+# 本地打包 / 资料 / 个人覆盖（不上传）
+pss-assistant-windows.zip
+*.docx
+*.jpg
+data/static/name_overrides.json
+dist/
