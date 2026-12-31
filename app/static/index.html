@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PSS 助手 · 船员合成</title>
+  <link rel="stylesheet" href="/static/style.css?v=20261222d">
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar">
+  <div class="brand">
+    <span class="logo">▲</span>
+    <div>
+      <div class="title">PSS 助手</div>
+      <div class="subtitle">像素星舰 · 船员合成</div>
+    </div>
+  </div>
+  <nav class="tabs">
+    <button class="tab active" data-tab="synthesis"><span class="nav-ico">⚙</span>合成计算</button>
+    <button class="tab" data-tab="plan"><span class="nav-ico">🗂</span>合成计划</button>
+    <button class="tab" data-tab="crew"><span class="nav-ico">👤</span>我的船员</button>
+    <button class="tab" data-tab="training"><span class="nav-ico">🏋</span>船员训练</button>
+    <button class="tab" data-tab="codex"><span class="nav-ico">📖</span>船员图鉴</button>
+    <button class="tab" data-tab="items"><span class="nav-ico">⚔</span>装备</button>
+    <button class="tab" data-tab="guide"><span class="nav-ico">🧭</span>流派参考</button>
+    <button class="tab" data-tab="bonds"><span class="nav-ico">🔗</span>派系羁绊</button>
+    <button class="tab" data-tab="help"><span class="nav-ico">❓</span>使用说明</button>
+  </nav>
+  <div class="sidebar-foot">本地运行 · 无需登录即可使用</div>
+</aside>
+
+<main>
+  <!-- ============ 合成计算 ============ -->
+  <section id="tab-synthesis" class="tab-panel active">
+    <div class="card inv-summary-bar">
+      <div>
+        <span class="muted">库存来源：</span>
+        <span id="invSummary">尚未录入船员</span>
+      </div>
+      <button id="goCrewBtn" class="btn tiny">管理我的船员 →</button>
+    </div>
+
+    <div class="card recommend-card">
+      <div class="card-head">
+        <h2>推荐合成（根据我的船员）</h2>
+        <div class="rec-head-right">
+          <label class="bond-source">流派联动：
+            <select id="recBuild"><option value="">不选流派（通用推荐）</option></select>
+          </label>
+          <button id="recGoPlan" class="btn tiny" title="根据当前库存和所选流派生成完整的合成计划">生成合成计划 →</button>
+          <span class="muted" id="recMeta"></span>
+        </div>
+      </div>
+      <div id="recBody" class="rec-body"><div class="muted">导入船员后，这里会根据你已有的船员推荐可立即合成的目标和路径。</div></div>
+    </div>
+
+    <div class="card target-card">
+      <div class="card-head"><h2>合成目标</h2></div>
+      <div class="target-row">
+        <div class="field grow">
+          <label>目标船员（先选星级筛选，再从下拉列表点击选择，或直接输入名称搜索；仅显示可合成的船员）</label>
+          <div id="targetStars" class="star-pills target-stars" title="按星级筛选目标船员"></div>
+          <div class="combo">
+            <input id="targetSearch" type="text" placeholder="点击下拉选择，或输入中文/英文名搜索，例如 米托 / C.P.U." autocomplete="off">
+            <button type="button" id="targetToggle" class="combo-caret" title="展开/收起船员列表">▾</button>
+            <div id="targetSuggest" class="suggest hidden"></div>
+          </div>
+        </div>
+        <div class="field small">
+          <label>新合成数量</label>
+          <input id="wantInput" type="number" min="1" max="20" value="1">
+        </div>
+        <div class="field small">
+          <label>&nbsp;</label>
+          <button id="solveBtn" class="btn primary" disabled>计算最优路径</button>
+        </div>
+      </div>
+      <div id="targetSelected" class="selected-target muted">尚未选择目标</div>
+    </div>
+
+    <div class="card result-card">
+      <div class="card-head"><h2>合成路径</h2><span id="resultMeta" class="muted"></span></div>
+      <div id="resultBody" class="result-body">
+        <div class="empty">先在「我的船员」里录入或登录导入你的船员，再在这里选择目标船员，点击「计算最优路径」。
+          <div class="empty-sub">求解器会优先保留你每种船员的最后一份、优先消耗多余重复的船员，并让总步数最少。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 我的船员 ============ -->
+  <section id="tab-crew" class="tab-panel">
+    <div class="card inventory-card">
+      <div class="card-head">
+        <h2>我的船员 <span id="invTotal" class="muted"></span></h2>
+        <div class="mini-actions">
+          <button id="loginBtn" class="btn tiny primary" title="登录账号只读导入船员（含仓库库存）">从账号导入（登录）</button>
+          <button id="importBtn" class="btn tiny">导入 JSON</button>
+          <button id="exportBtn" class="btn tiny">导出</button>
+          <button id="clearBtn" class="btn tiny danger">清空</button>
+          <input type="file" id="importFile" accept="application/json,.json" hidden>
+        </div>
+      </div>
+      <div id="collectionStats" class="collection-stats"></div>
+      <p class="hint">这里只显示你导入的船员（从账号只读导入，或导入之前的 JSON 备份），数量与导入来源保持一致、不可手动修改。数据保存在浏览器本地；「保留」只用于合成计算时锁定该船员不被消耗，不影响数量。</p>
+      <div id="invList" class="scroll-list inv-list"></div>
+    </div>
+  </section>
+
+  <!-- ============ 船员图鉴 ============ -->
+  <section id="tab-codex" class="tab-panel">
+    <div class="card codex-toolbar">
+      <div class="row">
+        <input id="codexSearch" type="search" placeholder="搜索中文名 / 英文名 / 技能 / 团队…" autocomplete="off">
+        <select id="codexTeam" title="按团队筛选"><option value="">全部团队</option></select>
+        <label class="check"><input type="checkbox" id="codexProducible"> 仅可合成</label>
+        <span id="codexCount" class="muted"></span>
+      </div>
+      <div id="codexStars" class="star-pills" title="按星级筛选"></div>
+    </div>
+    <div class="layout codex-layout">
+      <div class="card codex-list-card">
+        <div id="codexList" class="scroll-list codex-list"></div>
+      </div>
+      <div class="card codex-detail-card">
+        <div id="codexDetail" class="codex-detail">
+          <div class="empty">从左侧选择一名船员，查看属性、技能、团队效果与合成配方。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 装备 ============ -->
+  <section id="tab-items" class="tab-panel">
+    <div class="card codex-toolbar">
+      <div class="row">
+        <input id="itemSearch" type="search" placeholder="搜索装备名称 / 属性加成…" autocomplete="off">
+        <label class="check"><input type="checkbox" id="itemCraftableOnly"> 仅可合成</label>
+        <span id="itemCount" class="muted"></span>
+      </div>
+      <p class="hint" style="margin:6px 0 0">默认排序：常见、获取简单的装备在前（普通 → 精英 → 独特 → 史诗 → 英雄 → 特殊 → 传奇，同品质可合成的在前）；月赛、活动、限定类装备统一排到最后并标注「限定」。</p>
+      <div id="itemCats" class="star-pills" title="按部位/类型筛选"></div>
+      <div id="itemEnhTypes" class="star-pills" title="按装备属性筛选"></div>
+      <div id="itemRarities" class="star-pills" title="按品质筛选"></div>
+    </div>
+    <div class="layout codex-layout">
+      <div class="card codex-list-card">
+        <div id="itemList" class="scroll-list codex-list"></div>
+      </div>
+      <div class="card codex-detail-card">
+        <div id="itemDetail" class="codex-detail">
+          <div class="empty">从左侧选择一件装备，查看信息、合成路径与所需材料。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 流派参考 ============ -->
+  <section id="tab-guide" class="tab-panel">
+    <div id="guideHome">
+      <div class="card builds-hero">
+        <div class="card-head"><h2>萌新 10 级流派选择</h2><span class="muted">整理自文档《萌新10级流派选择》</span></div>
+        <p class="hint" id="buildsNote">点击任意流派卡片，查看需要的船员，并结合「我的船员」库存计算流派成型进度。</p>
+      </div>
+      <div id="buildsSections"><div class="empty">加载流派数据中…</div></div>
+      <div id="transitionalRecs"></div>
+    </div>
+    <div id="guideDetail" class="hidden"></div>
+    <div id="guideRaw" class="hidden">
+      <div class="card guide-card">
+        <div class="card-head"><h2>原文逐字版</h2></div>
+        <div id="guideBody" class="guide-body"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 派系羁绊 ============ -->
+  <section id="tab-bonds" class="tab-panel">
+    <div class="card builds-hero">
+      <div class="card-head"><h2>派系羁绊（阵容模拟）</h2><span class="muted" id="bondsSummary"></span></div>
+      <p class="hint">按「我的船员」中拥有的不同船员计数：同一种船员重复拥有不增加激活或增强进度（与游戏内“上阵”规则一致）。拥有的人越多，团队效果越强。</p>
+      <div class="bond-toolbar">
+        <label class="bond-source">模拟来源：
+          <select id="bondBuild"><option value="">按我的船员（全部羁绊）</option></select>
+        </label>
+        <div class="star-pills" id="bondFilter">
+          <button class="star-pill active" data-bf="all">全部</button>
+          <button class="star-pill" data-bf="active">已激活</button>
+          <button class="star-pill" data-bf="inactive">未激活</button>
+        </div>
+      </div>
+    </div>
+    <div id="bondsGrid"></div>
+  </section>
+
+  <!-- ============ 使用说明 ============ -->
+  <section id="tab-help" class="tab-panel">
+    <div class="card help-card">
+      <div class="card-head"><h2>使用说明</h2></div>
+      <div class="help-body">
+        <h3>这个工具能做什么</h3>
+        <p>本地运行的像素星舰（国际服）辅助工具，所有数据来自官方公开 API 与素材，保存在本机；除「从账号导入（可选）」外，不需要登录。</p>
+        <h3>各功能块</h3>
+        <ul>
+          <li><b>合成计算</b>：根据「我的船员」库存，为指定目标船员计算最优合成路径（优先保留每种船员的最后一份、优先消耗重复多余的、步数最少）。可以设置“保留”锁定不想被消耗的船员。</li>
+          <li><b>我的船员</b>：管理你自己的船员库存（含仓库库存）。支持手动添加、从账号只读导入（可选，需登录）、导入/导出 JSON；按星级分组，显示收藏进度。</li>
+          <li><b>船员训练</b>：读取账号下每名船员的训练上限（最多可训练次数）、已训练次数进度与各属性训练效果；点击任意船员可查看详细训练数据。</li>
+          <li><b>船员图鉴</b>：557 名船员的中文名、属性（初始/满级）、技能（当前/上限效果）、团队效果与同团队成员、合成配方（作为产物 / 作为材料）；支持中文名/英文名/技能/团队搜索、星级筛选、团队筛选。</li>
+          <li><b>装备</b>：2,375 件装备/物品资料，含图标、品质（1★~7★）、属性加成、合成所需材料、总消耗、完整合成路径树、基础材料汇总与合成步骤。</li>
+          <li><b>流派参考</b>：10 级过渡与 14 级转型流派卡片；点击查看所需船员，并按你的库存显示流派成型进度和缺口。</li>
+          <li><b>派系羁绊</b>：按你拥有的不同船员统计 34 个团队的激活情况、当前人数、下一档增强条件与效果数值。</li>
+        </ul>
+        <h3>数据说明</h3>
+        <ul>
+          <li>船员与装备数据来自国际服公开 API（无需登录）；船员中文名、技能、团队效果来自文档 PSS-CRS；流派内容来自文档《萌新10级流派选择》。</li>
+          <li>「我的船员」数据保存在浏览器本地（localStorage）；清理浏览器数据会清空，建议定期在「我的船员」里点「导出」备份 JSON。</li>
+          <li>「从账号导入（登录）」为可选功能：密码只发送给本机后端用于官方 API 登录，不保存、不写日志；只读获取船员，不执行任何游戏内操作。</li>
+          <li>流派参考中部分攻略昵称未能对应到图鉴（如莱洛什、熊猫、动画、七夕、圣诞、攻壳等），这些项会单独列出且不计入成型进度。</li>
+        </ul>
+        <h3>常见问题</h3>
+        <ul>
+          <li><b>为什么合成计算提示库存不足？</b> 目标船员需要指定的两两配方逐级合成；请确认材料是否足够、是否被「保留」锁定，或补录库存。</li>
+          <li><b>为什么进度不到 100%？</b> 流派需求里有未匹配图鉴的昵称或借用项，它们不计入进度分母之外的可计算部分；以“已满足 X/Y（已匹配图鉴）”为准。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 合成计划 ============ -->
+  <section id="tab-plan" class="tab-panel">
+    <div class="card builds-hero">
+      <div class="card-head"><h2>合成计划</h2><span class="muted" id="planMeta"></span></div>
+      <p class="hint">根据你的船员库存自动规划一整套合成操作：<b>添加了优先目标</b>时，围绕你指定的船员（如 金刚×2、魅魔×1）做最优规划；<b>未添加优先目标</b>时自动按最优方案：选了流派 → 为该流派补齐缺口（尽量多补、尽量不耗光任何一种船员、步数最少）；未选流派 → 优先用多余重复的船员合成未拥有的新船员（星级高的优先）。选择流派时，规划还会结合流派所需的船员属性与技能：导航人看导航（技能优先 紧急加速/静滞护盾）、武器人看武器（技能最优 紧急加速，冰冻冲击/静滞护盾也可以）、科技人看科学（技能优先 静滞护盾/冰冻冲击）、引擎人看工程、跑修看维修+速度（技能优先 血之渴望、其次 紧急修复）、传的人看血量+攻击+技能。契合度按流派各定位的人数加权（例如极限炮需要 18 名武器人、7 名导航人，武器相关契合度权重更高，导航/武器技能“紧急加速”仍加分），每名船员按自己最适合的定位计分；优先消耗对当前流派帮助较小的现有船员，合成过渡/中间船员时也优先选择更符合流派需求的路径。</p>
+      <div class="bond-toolbar">
+        <label class="bond-source">规划目标：
+          <select id="planBuild"><option value="">通用规划（不选流派）</option></select>
+        </label>
+        <button id="planRun" class="btn primary">生成合成计划</button>
+        <label class="check" title="默认不消耗任何已有船员的最后一份；勾选后为了补齐缺口可能消耗独一份船员"><input type="checkbox" id="planAllowLoss"> 允许消耗每种船员的最后一份（尽力补齐）</label>
+      </div>
+      <div class="plan-priority-box">
+        <div class="muted" style="margin-bottom:4px">优先合成目标（可选）：指定后计划将优先围绕这些船员规划，例如「金刚 ×2」或「金刚 ×1 + 魅魔 ×1」；此时流派仅作为参考背景。</div>
+        <div class="row plan-priority-row">
+          <div class="combo grow">
+            <input id="planPrioritySearch" type="text" placeholder="搜索可合成的船员（中文 / 英文 / 昵称）…" autocomplete="off">
+            <div id="planPrioritySuggest" class="suggest hidden"></div>
+          </div>
+          <input id="planPriorityQty" type="number" min="1" max="20" value="1" style="width:76px" title="数量">
+          <button id="planPriorityAdd" class="btn">＋ 添加目标</button>
+        </div>
+        <div id="planPriorityList" class="plan-priority-list"></div>
+        <div class="plan-protect-box">
+          <div class="muted" style="margin-bottom:4px">禁止作为耗材的船员（可选）： 加入的船员在规划任何合成路径时都不会被消耗（即使有多份）</div>
+          <div class="row plan-priority-row">
+            <div class="combo grow">
+              <input id="planProtectSearch" type="text" placeholder="搜索要保护的船员（中文 / 英文 / 昵称）…" autocomplete="off">
+              <div id="planProtectSuggest" class="suggest hidden"></div>
+            </div>
+            <button id="planProtectAdd" class="btn">🚫 加入禁止耗材</button>
+          </div>
+          <div id="planProtectList" class="plan-priority-list"></div>
+        </div>
+        <div id="planBuildCrew" class="plan-build-crew"></div>
+      </div>
+    </div>
+    <div id="planBody"><div class="empty">导入船员后，这里会给出完整的合成计划。</div></div>
+  </section>
+
+  <!-- ============ 船员训练 ============ -->
+  <section id="tab-training" class="tab-panel">
+    <div class="card builds-hero">
+      <div class="card-head"><h2>船员训练</h2><span class="muted" id="trainingMeta"></span></div>
+      <p class="hint">读取你账号下每名船员的<b>训练上限</b>（游戏内 TrainingCapacity，即最多可训练次数）与当前训练进度。<b>训练次数进度</b> = 已训练次数 / 训练上限；<b>训练效果</b> = 各属性加成百分比，并换算成满级属性提升后的数值。</p>
+      <div class="bond-toolbar">
+        <button id="trainingLoadBtn" class="btn primary">读取我的船员训练数据</button>
+        <input id="trainingSearch" type="search" placeholder="搜索船员名…" style="max-width:220px">
+        <select id="trainingSort" title="排序">
+          <option value="pct_desc">进度从高到低</option>
+          <option value="remain_asc">剩余次数从少到多</option>
+          <option value="remain_desc">剩余次数从多到少</option>
+          <option value="level_desc">等级从高到低</option>
+        </select>
+        <label class="check"><input type="checkbox" id="trainingOnlyTrained"> 仅看已训练的</label>
+      </div>
+    </div>
+    <div id="trainingSummary"></div>
+    <div id="trainingList"><div class="empty">点击上方「读取我的船员训练数据」查看训练进度（需要已登录账号）。</div></div>
+    <div id="trainingDetail" class="hidden"></div>
+  </section>
+</main>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+<script src="/static/app.js?v=20261222d"></script>
+</body>
+</html>

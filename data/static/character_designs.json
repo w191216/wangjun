@@ -1,0 +1,5572 @@
+{
+ "1": {
+  "character_design_id": 1,
+  "character_design_name": "Laura",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2852
+ },
+ "2": {
+  "character_design_id": 2,
+  "character_design_name": "Lisa",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2904
+ },
+ "3": {
+  "character_design_id": 3,
+  "character_design_name": "Michelle",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2885
+ },
+ "4": {
+  "character_design_id": 4,
+  "character_design_name": "Bobby",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2851
+ },
+ "5": {
+  "character_design_id": 5,
+  "character_design_name": "Edward",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2905
+ },
+ "6": {
+  "character_design_id": 6,
+  "character_design_name": "Tony",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2886
+ },
+ "7": {
+  "character_design_id": 7,
+  "character_design_name": "Green Ranger - Oliver",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2875
+ },
+ "8": {
+  "character_design_id": 8,
+  "character_design_name": "Engineer Bob",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3360
+ },
+ "9": {
+  "character_design_id": 9,
+  "character_design_name": "Big Football Fan",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3011
+ },
+ "10": {
+  "character_design_id": 10,
+  "character_design_name": "Mr Coconut",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3366
+ },
+ "11": {
+  "character_design_id": 11,
+  "character_design_name": "Verunus",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2872
+ },
+ "12": {
+  "character_design_id": 12,
+  "character_design_name": "Menga Linuxer",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2897
+ },
+ "13": {
+  "character_design_id": 13,
+  "character_design_name": "Visiri Capt'n",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 14,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2878
+ },
+ "14": {
+  "character_design_id": 14,
+  "character_design_name": "Medusa",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 14,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3409
+ },
+ "15": {
+  "character_design_id": 15,
+  "character_design_name": "Doge",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 5,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2876
+ },
+ "16": {
+  "character_design_id": 16,
+  "character_design_name": "Serge Eric",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2903
+ },
+ "17": {
+  "character_design_id": 17,
+  "character_design_name": "Robot",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 10,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3359
+ },
+ "18": {
+  "character_design_id": 18,
+  "character_design_name": "Yusi",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3364
+ },
+ "19": {
+  "character_design_id": 19,
+  "character_design_name": "Xin",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4868
+ },
+ "20": {
+  "character_design_id": 20,
+  "character_design_name": "Monk",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13159
+ },
+ "21": {
+  "character_design_id": 21,
+  "character_design_name": "Roborob",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 10,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3361
+ },
+ "22": {
+  "character_design_id": 22,
+  "character_design_name": "Steve",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2851
+ },
+ "23": {
+  "character_design_id": 23,
+  "character_design_name": "Lin",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2852
+ },
+ "24": {
+  "character_design_id": 24,
+  "character_design_name": "Hulk",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2886
+ },
+ "25": {
+  "character_design_id": 25,
+  "character_design_name": "Michelle",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2885
+ },
+ "26": {
+  "character_design_id": 26,
+  "character_design_name": "Kevin",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2905
+ },
+ "27": {
+  "character_design_id": 27,
+  "character_design_name": "Monica",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2904
+ },
+ "28": {
+  "character_design_id": 28,
+  "character_design_name": "Visiri Assassin",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 14,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2877
+ },
+ "29": {
+  "character_design_id": 29,
+  "character_design_name": "Ponytail Alien",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 31,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2879
+ },
+ "30": {
+  "character_design_id": 30,
+  "character_design_name": "Area51 Alien",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 13,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2881
+ },
+ "31": {
+  "character_design_id": 31,
+  "character_design_name": "Dennis",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2869
+ },
+ "32": {
+  "character_design_id": 32,
+  "character_design_name": "Demon Boy",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "FireWalk",
+  "collection_design_id": 25,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2889
+ },
+ "33": {
+  "character_design_id": 33,
+  "character_design_name": "Professor",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3370
+ },
+ "34": {
+  "character_design_id": 34,
+  "character_design_name": "Mikael Monnier",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3425
+ },
+ "35": {
+  "character_design_id": 35,
+  "character_design_name": "Oren Marcus",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13156
+ },
+ "36": {
+  "character_design_id": 36,
+  "character_design_name": "Rob",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13157
+ },
+ "37": {
+  "character_design_id": 37,
+  "character_design_name": "Thomas",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4867
+ },
+ "38": {
+  "character_design_id": 38,
+  "character_design_name": "Eric",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13160
+ },
+ "39": {
+  "character_design_id": 39,
+  "character_design_name": "Elf",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2902
+ },
+ "40": {
+  "character_design_id": 40,
+  "character_design_name": "Captain",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2923
+ },
+ "41": {
+  "character_design_id": 41,
+  "character_design_name": "Vivien",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10872
+ },
+ "42": {
+  "character_design_id": 42,
+  "character_design_name": "Lollita",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2873
+ },
+ "43": {
+  "character_design_id": 43,
+  "character_design_name": "Male Nurse",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2871
+ },
+ "44": {
+  "character_design_id": 44,
+  "character_design_name": "Kent",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13161
+ },
+ "45": {
+  "character_design_id": 45,
+  "character_design_name": "Government Soldier",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2899
+ },
+ "46": {
+  "character_design_id": 46,
+  "character_design_name": "Gentleman",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3369
+ },
+ "47": {
+  "character_design_id": 47,
+  "character_design_name": "Ninja",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2896
+ },
+ "48": {
+  "character_design_id": 48,
+  "character_design_name": "Good student",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2884
+ },
+ "49": {
+  "character_design_id": 49,
+  "character_design_name": "Walking Skeleton",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 23,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2874
+ },
+ "50": {
+  "character_design_id": 50,
+  "character_design_name": "Grandpa",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2870
+ },
+ "51": {
+  "character_design_id": 51,
+  "character_design_name": "Arctic Pole Boy",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 22,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2880
+ },
+ "52": {
+  "character_design_id": 52,
+  "character_design_name": "Astronaut",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2882
+ },
+ "53": {
+  "character_design_id": 53,
+  "character_design_name": "Evil General",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 25,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2890
+ },
+ "54": {
+  "character_design_id": 54,
+  "character_design_name": "Collins",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2905
+ },
+ "55": {
+  "character_design_id": 55,
+  "character_design_name": "Alex",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2905
+ },
+ "56": {
+  "character_design_id": 56,
+  "character_design_name": "Jake",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2851
+ },
+ "57": {
+  "character_design_id": 57,
+  "character_design_name": "Larry",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2851
+ },
+ "58": {
+  "character_design_id": 58,
+  "character_design_name": "Monkey King",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13164
+ },
+ "59": {
+  "character_design_id": 59,
+  "character_design_name": "Peter",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2851
+ },
+ "60": {
+  "character_design_id": 60,
+  "character_design_name": "Skully",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2851
+ },
+ "61": {
+  "character_design_id": 61,
+  "character_design_name": "Tran",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2905
+ },
+ "62": {
+  "character_design_id": 62,
+  "character_design_name": "Sakura",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3367
+ },
+ "63": {
+  "character_design_id": 63,
+  "character_design_name": "Gong Fu girl",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2955
+ },
+ "64": {
+  "character_design_id": 64,
+  "character_design_name": "Sarah",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2852
+ },
+ "65": {
+  "character_design_id": 65,
+  "character_design_name": "Jemima ",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13165
+ },
+ "66": {
+  "character_design_id": 66,
+  "character_design_name": "Jane",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2904
+ },
+ "67": {
+  "character_design_id": 67,
+  "character_design_name": "Cara",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2883
+ },
+ "68": {
+  "character_design_id": 68,
+  "character_design_name": "Witch",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 23,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2906
+ },
+ "69": {
+  "character_design_id": 69,
+  "character_design_name": "Jessica",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 4,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2974
+ },
+ "70": {
+  "character_design_id": 70,
+  "character_design_name": "Linda",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2904
+ },
+ "71": {
+  "character_design_id": 71,
+  "character_design_name": "Tina",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13158
+ },
+ "72": {
+  "character_design_id": 72,
+  "character_design_name": "Mary",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2904
+ },
+ "73": {
+  "character_design_id": 73,
+  "character_design_name": "Candy",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2852
+ },
+ "74": {
+  "character_design_id": 74,
+  "character_design_name": "Invader",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 13,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3013
+ },
+ "75": {
+  "character_design_id": 75,
+  "character_design_name": "Blingy Captain",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13162
+ },
+ "76": {
+  "character_design_id": 76,
+  "character_design_name": "Bling Captain",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13166
+ },
+ "77": {
+  "character_design_id": 77,
+  "character_design_name": "Roach",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 5,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2887
+ },
+ "78": {
+  "character_design_id": 78,
+  "character_design_name": "Emily",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2926
+ },
+ "79": {
+  "character_design_id": 79,
+  "character_design_name": "Golden Soldier",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2892
+ },
+ "80": {
+  "character_design_id": 80,
+  "character_design_name": "Salon Customer",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 4,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2895
+ },
+ "81": {
+  "character_design_id": 81,
+  "character_design_name": "Kingpin",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 28,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3343
+ },
+ "82": {
+  "character_design_id": 82,
+  "character_design_name": "Office Exec",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 4,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3372
+ },
+ "83": {
+  "character_design_id": 83,
+  "character_design_name": "David",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 4,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10136
+ },
+ "84": {
+  "character_design_id": 84,
+  "character_design_name": "Paul",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 4,
+  "min_ship_level": 1,
+  "profile_sprite_id": 51
+ },
+ "85": {
+  "character_design_id": 85,
+  "character_design_name": "Omar",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 4,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3371
+ },
+ "86": {
+  "character_design_id": 86,
+  "character_design_name": "Jesus",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 22,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2894
+ },
+ "87": {
+  "character_design_id": 87,
+  "character_design_name": "Teddy",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 22,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2976
+ },
+ "88": {
+  "character_design_id": 88,
+  "character_design_name": "Liu Bei",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 2,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12023
+ },
+ "89": {
+  "character_design_id": 89,
+  "character_design_name": "Guan Yu",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 2,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3407
+ },
+ "90": {
+  "character_design_id": 90,
+  "character_design_name": "Zhang Fei",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 2,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12020
+ },
+ "91": {
+  "character_design_id": 91,
+  "character_design_name": "Dong Zhuo",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 2,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3362
+ },
+ "92": {
+  "character_design_id": 92,
+  "character_design_name": "Cao Cao",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 2,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3365
+ },
+ "93": {
+  "character_design_id": 93,
+  "character_design_name": "Lyu Bu",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 2,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3376
+ },
+ "94": {
+  "character_design_id": 94,
+  "character_design_name": "Zhao Yun",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 2,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13163
+ },
+ "95": {
+  "character_design_id": 95,
+  "character_design_name": "Zhuge Liang",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 2,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3427
+ },
+ "96": {
+  "character_design_id": 96,
+  "character_design_name": "Da Qiao",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 2,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3368
+ },
+ "97": {
+  "character_design_id": 97,
+  "character_design_name": "Xiao Qiao",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 2,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3373
+ },
+ "98": {
+  "character_design_id": 98,
+  "character_design_name": "Easter Bunny",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 27,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2959
+ },
+ "99": {
+  "character_design_id": 99,
+  "character_design_name": "Mr Egggg",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 27,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2958
+ },
+ "100": {
+  "character_design_id": 100,
+  "character_design_name": "Giant Slime",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 23,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2898
+ },
+ "101": {
+  "character_design_id": 101,
+  "character_design_name": "Simon",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2975
+ },
+ "102": {
+  "character_design_id": 102,
+  "character_design_name": "Rocky",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 25,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2850
+ },
+ "103": {
+  "character_design_id": 103,
+  "character_design_name": "Golden Boy",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2891
+ },
+ "104": {
+  "character_design_id": 104,
+  "character_design_name": "Cat Boy",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2924
+ },
+ "105": {
+  "character_design_id": 105,
+  "character_design_name": "Tin Man",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 10,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2900
+ },
+ "106": {
+  "character_design_id": 106,
+  "character_design_name": "Abu",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2893
+ },
+ "107": {
+  "character_design_id": 107,
+  "character_design_name": "Mecha",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 10,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3010
+ },
+ "108": {
+  "character_design_id": 108,
+  "character_design_name": "Foxy Girl",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2925
+ },
+ "109": {
+  "character_design_id": 109,
+  "character_design_name": "Dr Sera",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2888
+ },
+ "110": {
+  "character_design_id": 110,
+  "character_design_name": "Silver Paladin",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 15,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2993
+ },
+ "112": {
+  "character_design_id": 112,
+  "character_design_name": "Ronny",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 32,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2992
+ },
+ "113": {
+  "character_design_id": 113,
+  "character_design_name": "Baller",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 32,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2978
+ },
+ "114": {
+  "character_design_id": 114,
+  "character_design_name": "SCV",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2956
+ },
+ "115": {
+  "character_design_id": 115,
+  "character_design_name": "Professor Brenda",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3009
+ },
+ "116": {
+  "character_design_id": 116,
+  "character_design_name": "Paralympic God",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 32,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2977
+ },
+ "117": {
+  "character_design_id": 117,
+  "character_design_name": "Eva",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 10,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3170
+ },
+ "118": {
+  "character_design_id": 118,
+  "character_design_name": "Meowy Cat",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 3,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3171
+ },
+ "119": {
+  "character_design_id": 119,
+  "character_design_name": "Squid",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 21,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3172
+ },
+ "120": {
+  "character_design_id": 120,
+  "character_design_name": "Zombie",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 23,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3353
+ },
+ "121": {
+  "character_design_id": 121,
+  "character_design_name": "Zombieee",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 23,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3354
+ },
+ "122": {
+  "character_design_id": 122,
+  "character_design_name": "Mummy",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 23,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3363
+ },
+ "123": {
+  "character_design_id": 123,
+  "character_design_name": "Helen",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 4,
+  "min_ship_level": 1,
+  "profile_sprite_id": 19394
+ },
+ "124": {
+  "character_design_id": 124,
+  "character_design_name": "Chigs",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3374
+ },
+ "125": {
+  "character_design_id": 125,
+  "character_design_name": "Reaper",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 23,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3375
+ },
+ "126": {
+  "character_design_id": 126,
+  "character_design_name": "Sniper",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3389
+ },
+ "127": {
+  "character_design_id": 127,
+  "character_design_name": "AQ",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 25,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3406
+ },
+ "128": {
+  "character_design_id": 128,
+  "character_design_name": "Turkey Man",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 5,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3440
+ },
+ "129": {
+  "character_design_id": 129,
+  "character_design_name": "Wolfy",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 5,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3597
+ },
+ "130": {
+  "character_design_id": 130,
+  "character_design_name": "Dark Matter Hero",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3598
+ },
+ "131": {
+  "character_design_id": 131,
+  "character_design_name": "Old Driver",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3599
+ },
+ "132": {
+  "character_design_id": 132,
+  "character_design_name": "Robo Santa",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 22,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3600
+ },
+ "133": {
+  "character_design_id": 133,
+  "character_design_name": "Orc",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 23,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2957
+ },
+ "134": {
+  "character_design_id": 134,
+  "character_design_name": "Soda Delivery Guy",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3422
+ },
+ "135": {
+  "character_design_id": 135,
+  "character_design_name": "Zakian",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 31,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3893
+ },
+ "136": {
+  "character_design_id": 136,
+  "character_design_name": "Giant Chicken",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 5,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3895
+ },
+ "137": {
+  "character_design_id": 137,
+  "character_design_name": "Roger",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3909
+ },
+ "138": {
+  "character_design_id": 138,
+  "character_design_name": "Dark Matter Legend",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3940
+ },
+ "139": {
+  "character_design_id": 139,
+  "character_design_name": "Transport Driver",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3927
+ },
+ "140": {
+  "character_design_id": 140,
+  "character_design_name": "Phoenix",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 5,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3953
+ },
+ "141": {
+  "character_design_id": 141,
+  "character_design_name": "Dark Matter Mechi",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4145
+ },
+ "142": {
+  "character_design_id": 142,
+  "character_design_name": "Mr Blue",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4146
+ },
+ "143": {
+  "character_design_id": 143,
+  "character_design_name": "D.R.A.G.O.N",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 31,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4144
+ },
+ "144": {
+  "character_design_id": 144,
+  "character_design_name": "Brie",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 24,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3631
+ },
+ "145": {
+  "character_design_id": 145,
+  "character_design_name": "Bogan",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4176
+ },
+ "146": {
+  "character_design_id": 146,
+  "character_design_name": "Saint Patrick",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4299
+ },
+ "147": {
+  "character_design_id": 147,
+  "character_design_name": "King Dong",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "Bloodlust",
+  "collection_design_id": 5,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4298
+ },
+ "148": {
+  "character_design_id": 148,
+  "character_design_name": "Taura",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 9,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4404
+ },
+ "149": {
+  "character_design_id": 149,
+  "character_design_name": "D.R.A.K.E",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 31,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4405
+ },
+ "150": {
+  "character_design_id": 150,
+  "character_design_name": "Bad Uncle",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4409
+ },
+ "151": {
+  "character_design_id": 151,
+  "character_design_name": "Maya",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 4,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4408
+ },
+ "152": {
+  "character_design_id": 152,
+  "character_design_name": "Huntress",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 25,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4422
+ },
+ "153": {
+  "character_design_id": 153,
+  "character_design_name": "Dr Dong",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4549
+ },
+ "154": {
+  "character_design_id": 154,
+  "character_design_name": "Hairdresser",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 24,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4816
+ },
+ "155": {
+  "character_design_id": 155,
+  "character_design_name": "Bio Android",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4635
+ },
+ "156": {
+  "character_design_id": 156,
+  "character_design_name": "Ryzen",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4634
+ },
+ "157": {
+  "character_design_id": 157,
+  "character_design_name": "Mama",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4732
+ },
+ "158": {
+  "character_design_id": 158,
+  "character_design_name": "Froggy",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 21,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4817
+ },
+ "159": {
+  "character_design_id": 159,
+  "character_design_name": "Geeky Vincent",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4818
+ },
+ "160": {
+  "character_design_id": 160,
+  "character_design_name": "Le Vincent",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4827
+ },
+ "161": {
+  "character_design_id": 161,
+  "character_design_name": "Alpaco",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 5,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4951
+ },
+ "162": {
+  "character_design_id": 162,
+  "character_design_name": "Draconian Mecha",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 31,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4965
+ },
+ "163": {
+  "character_design_id": 163,
+  "character_design_name": "Tiffany",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4978
+ },
+ "164": {
+  "character_design_id": 164,
+  "character_design_name": "Angry Squid",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 21,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5045
+ },
+ "165": {
+  "character_design_id": 165,
+  "character_design_name": "Hydra",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 21,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5044
+ },
+ "166": {
+  "character_design_id": 166,
+  "character_design_name": "Medical Droid I",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 40,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5372
+ },
+ "167": {
+  "character_design_id": 167,
+  "character_design_name": "Ribi",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "SetFire",
+  "collection_design_id": 24,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5366
+ },
+ "168": {
+  "character_design_id": 168,
+  "character_design_name": "Medical Droid II",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 40,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5372
+ },
+ "169": {
+  "character_design_id": 169,
+  "character_design_name": "Medical Droid III",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 40,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5372
+ },
+ "170": {
+  "character_design_id": 170,
+  "character_design_name": "Medical Droid IV",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 40,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5372
+ },
+ "171": {
+  "character_design_id": 171,
+  "character_design_name": "Medical Droid V",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 40,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5506
+ },
+ "172": {
+  "character_design_id": 172,
+  "character_design_name": "Defender Droid I",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5374
+ },
+ "173": {
+  "character_design_id": 173,
+  "character_design_name": "Defender Droid II",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5374
+ },
+ "174": {
+  "character_design_id": 174,
+  "character_design_name": "Defender Droid III",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5374
+ },
+ "175": {
+  "character_design_id": 175,
+  "character_design_name": "Defender Droid IV",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5374
+ },
+ "176": {
+  "character_design_id": 176,
+  "character_design_name": "Defender Droid V",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4635
+ },
+ "177": {
+  "character_design_id": 177,
+  "character_design_name": "Assault Droid I",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5373
+ },
+ "178": {
+  "character_design_id": 178,
+  "character_design_name": "Assault Droid II",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5373
+ },
+ "179": {
+  "character_design_id": 179,
+  "character_design_name": "Assault Droid IIII",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5373
+ },
+ "180": {
+  "character_design_id": 180,
+  "character_design_name": "Assault Droid IV",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5373
+ },
+ "181": {
+  "character_design_id": 181,
+  "character_design_name": "Assault Droid V",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5243
+ },
+ "182": {
+  "character_design_id": 182,
+  "character_design_name": "King Salamander",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5368
+ },
+ "183": {
+  "character_design_id": 183,
+  "character_design_name": "Pirate King",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12333
+ },
+ "184": {
+  "character_design_id": 184,
+  "character_design_name": "Zakian Assassin",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 31,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5604
+ },
+ "185": {
+  "character_design_id": 185,
+  "character_design_name": "Mcdonalds",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 32,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5632
+ },
+ "186": {
+  "character_design_id": 186,
+  "character_design_name": "Stove Tops",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 4,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5692
+ },
+ "187": {
+  "character_design_id": 187,
+  "character_design_name": "Ethan",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 4,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5645
+ },
+ "188": {
+  "character_design_id": 188,
+  "character_design_name": "Brenda Linuxer",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 18456
+ },
+ "189": {
+  "character_design_id": 189,
+  "character_design_name": "Huge Hellaloya",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 4,
+  "min_ship_level": 1,
+  "profile_sprite_id": 6855
+ },
+ "190": {
+  "character_design_id": 190,
+  "character_design_name": "Dolores",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5387
+ },
+ "191": {
+  "character_design_id": 191,
+  "character_design_name": "Robyna Hoots",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 6869
+ },
+ "192": {
+  "character_design_id": 192,
+  "character_design_name": "Keira",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 6870
+ },
+ "193": {
+  "character_design_id": 193,
+  "character_design_name": "Masky Lia",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 15,
+  "min_ship_level": 1,
+  "profile_sprite_id": 6871
+ },
+ "194": {
+  "character_design_id": 194,
+  "character_design_name": "Red Ninja",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "SetFire",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 6872
+ },
+ "195": {
+  "character_design_id": 195,
+  "character_design_name": "Admiral Serena",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 32,
+  "min_ship_level": 1,
+  "profile_sprite_id": 6856
+ },
+ "196": {
+  "character_design_id": 196,
+  "character_design_name": "Pinkzilla",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "FireWalk",
+  "collection_design_id": 25,
+  "min_ship_level": 1,
+  "profile_sprite_id": 6873
+ },
+ "197": {
+  "character_design_id": 197,
+  "character_design_name": "Miss Jane",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "FireWalk",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 6886
+ },
+ "198": {
+  "character_design_id": 198,
+  "character_design_name": "Camille",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 6899
+ },
+ "199": {
+  "character_design_id": 199,
+  "character_design_name": "Mr Horse",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "SetFire",
+  "collection_design_id": 5,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7266
+ },
+ "200": {
+  "character_design_id": 200,
+  "character_design_name": "Mini Droid I",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7342
+ },
+ "201": {
+  "character_design_id": 201,
+  "character_design_name": "Mini Droid II",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7342
+ },
+ "203": {
+  "character_design_id": 203,
+  "character_design_name": "Santa's Helpstress",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 22,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7441
+ },
+ "204": {
+  "character_design_id": 204,
+  "character_design_name": "Santa's Helper",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 22,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7440
+ },
+ "205": {
+  "character_design_id": 205,
+  "character_design_name": "Nolan",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7628
+ },
+ "206": {
+  "character_design_id": 206,
+  "character_design_name": "Sagita",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 9,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8392
+ },
+ "207": {
+  "character_design_id": 207,
+  "character_design_name": "Tripod",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7600
+ },
+ "208": {
+  "character_design_id": 208,
+  "character_design_name": "Mr She",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 4,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7547
+ },
+ "209": {
+  "character_design_id": 209,
+  "character_design_name": "Whaler",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 21,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7724
+ },
+ "210": {
+  "character_design_id": 210,
+  "character_design_name": "Mr Old",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 4,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7494
+ },
+ "211": {
+  "character_design_id": 211,
+  "character_design_name": "Mr Alan",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 4,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7521
+ },
+ "212": {
+  "character_design_id": 212,
+  "character_design_name": "Mr Cray",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 4,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7534
+ },
+ "213": {
+  "character_design_id": 213,
+  "character_design_name": "Leon",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 4,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7780
+ },
+ "214": {
+  "character_design_id": 214,
+  "character_design_name": "Mini Droid III",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7342
+ },
+ "215": {
+  "character_design_id": 215,
+  "character_design_name": "Aaron",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7846
+ },
+ "216": {
+  "character_design_id": 216,
+  "character_design_name": "KS Gray",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 13,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7809
+ },
+ "217": {
+  "character_design_id": 217,
+  "character_design_name": "Sparko",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 4,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7795
+ },
+ "218": {
+  "character_design_id": 218,
+  "character_design_name": "Visiri Alchemist",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 14,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7779
+ },
+ "219": {
+  "character_design_id": 219,
+  "character_design_name": "Faerie Dragon",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 21,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7911
+ },
+ "220": {
+  "character_design_id": 220,
+  "character_design_name": "Lionheart",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "SetFire",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7912
+ },
+ "221": {
+  "character_design_id": 221,
+  "character_design_name": "Franky",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "SetFire",
+  "collection_design_id": 25,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7938
+ },
+ "222": {
+  "character_design_id": 222,
+  "character_design_name": "Tin Robot",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 10,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8000
+ },
+ "223": {
+  "character_design_id": 223,
+  "character_design_name": "P.A.N.D.A.",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 5,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8058
+ },
+ "224": {
+  "character_design_id": 224,
+  "character_design_name": "Alien McAlienface",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7688
+ },
+ "225": {
+  "character_design_id": 225,
+  "character_design_name": "Miss McAlienface",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 7688
+ },
+ "226": {
+  "character_design_id": 226,
+  "character_design_name": "Daft Kittus",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 3,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8155
+ },
+ "227": {
+  "character_design_id": 227,
+  "character_design_name": "King Ellie",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 5,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8154
+ },
+ "228": {
+  "character_design_id": 228,
+  "character_design_name": "Barot",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "SetFire",
+  "collection_design_id": 32,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8092
+ },
+ "229": {
+  "character_design_id": 229,
+  "character_design_name": "Maizi",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 23,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8290
+ },
+ "230": {
+  "character_design_id": 230,
+  "character_design_name": "Sphinx",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "FireWalk",
+  "collection_design_id": 3,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8153
+ },
+ "231": {
+  "character_design_id": 231,
+  "character_design_name": "Messiah",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 22,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8091
+ },
+ "232": {
+  "character_design_id": 232,
+  "character_design_name": "Private Brian",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8408
+ },
+ "233": {
+  "character_design_id": 233,
+  "character_design_name": "Cathulhu",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 3,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8117
+ },
+ "234": {
+  "character_design_id": 234,
+  "character_design_name": "Polar Bear",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 22,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8059
+ },
+ "235": {
+  "character_design_id": 235,
+  "character_design_name": "Drakian",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 31,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8556
+ },
+ "236": {
+  "character_design_id": 236,
+  "character_design_name": "Drakian Clone",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 31,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8556
+ },
+ "237": {
+  "character_design_id": 237,
+  "character_design_name": "Fed Laura",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 7,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9296
+ },
+ "238": {
+  "character_design_id": 238,
+  "character_design_name": "Fed Lisa",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 7,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9300
+ },
+ "239": {
+  "character_design_id": 239,
+  "character_design_name": "Fed Michelle",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 7,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9299
+ },
+ "240": {
+  "character_design_id": 240,
+  "character_design_name": "Fed Bobby",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 7,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9295
+ },
+ "241": {
+  "character_design_id": 241,
+  "character_design_name": "Fed Peter",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 7,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9301
+ },
+ "242": {
+  "character_design_id": 242,
+  "character_design_name": "Fed Tony",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 7,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9298
+ },
+ "243": {
+  "character_design_id": 243,
+  "character_design_name": "Pirate Loretta",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 6,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9303
+ },
+ "244": {
+  "character_design_id": 244,
+  "character_design_name": "Pirate Lia",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 6,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9306
+ },
+ "245": {
+  "character_design_id": 245,
+  "character_design_name": "Pirate Michelle",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 6,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9305
+ },
+ "246": {
+  "character_design_id": 246,
+  "character_design_name": "Pirate Alex",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 6,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9302
+ },
+ "247": {
+  "character_design_id": 247,
+  "character_design_name": "Pirate Edward",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 6,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9307
+ },
+ "248": {
+  "character_design_id": 248,
+  "character_design_name": "Pirate Tony",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 6,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9304
+ },
+ "249": {
+  "character_design_id": 249,
+  "character_design_name": "Qtarian Bobby",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 8,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9334
+ },
+ "250": {
+  "character_design_id": 250,
+  "character_design_name": "Qtarian Laura",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 8,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9335
+ },
+ "251": {
+  "character_design_id": 251,
+  "character_design_name": "Qtarian Tony",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 8,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9336
+ },
+ "252": {
+  "character_design_id": 252,
+  "character_design_name": "Qtarian Michelle",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 8,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9338
+ },
+ "253": {
+  "character_design_id": 253,
+  "character_design_name": "Qtarian Lisa",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 8,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9337
+ },
+ "254": {
+  "character_design_id": 254,
+  "character_design_name": "Qtarian Edward",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 8,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9339
+ },
+ "255": {
+  "character_design_id": 255,
+  "character_design_name": "Cancer",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 9,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8393
+ },
+ "256": {
+  "character_design_id": 256,
+  "character_design_name": "Gemini",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "SetFire",
+  "collection_design_id": 9,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8385
+ },
+ "257": {
+  "character_design_id": 257,
+  "character_design_name": "Fed Medic",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 7,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8797
+ },
+ "258": {
+  "character_design_id": 258,
+  "character_design_name": "First Mate",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 6,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8779
+ },
+ "259": {
+  "character_design_id": 259,
+  "character_design_name": "Qtarian Healer",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 8,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8617
+ },
+ "260": {
+  "character_design_id": 260,
+  "character_design_name": "Libra",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 9,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8387
+ },
+ "261": {
+  "character_design_id": 261,
+  "character_design_name": "Henry",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9042
+ },
+ "262": {
+  "character_design_id": 262,
+  "character_design_name": "Chihuahua",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 5,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9043
+ },
+ "265": {
+  "character_design_id": 265,
+  "character_design_name": "Sergeant Plasma",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9276
+ },
+ "266": {
+  "character_design_id": 266,
+  "character_design_name": "Mousey",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9219
+ },
+ "267": {
+  "character_design_id": 267,
+  "character_design_name": "Leo",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 9,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8386
+ },
+ "268": {
+  "character_design_id": 268,
+  "character_design_name": "Buns",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 27,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2959
+ },
+ "269": {
+  "character_design_id": 269,
+  "character_design_name": "Christian",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9527
+ },
+ "270": {
+  "character_design_id": 270,
+  "character_design_name": "Lilith",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 15,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9514
+ },
+ "271": {
+  "character_design_id": 271,
+  "character_design_name": "Abbie",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9661
+ },
+ "272": {
+  "character_design_id": 272,
+  "character_design_name": "Mistycball",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9444
+ },
+ "273": {
+  "character_design_id": 273,
+  "character_design_name": "Ardent Templar",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 15,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9475
+ },
+ "275": {
+  "character_design_id": 275,
+  "character_design_name": "Schrodinger",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 3,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9414
+ },
+ "276": {
+  "character_design_id": 276,
+  "character_design_name": "TJ",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9762
+ },
+ "277": {
+  "character_design_id": 277,
+  "character_design_name": "Angel",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 24,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9790
+ },
+ "278": {
+  "character_design_id": 278,
+  "character_design_name": "Bad Vlad",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10409
+ },
+ "279": {
+  "character_design_id": 279,
+  "character_design_name": "Ennui",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10392
+ },
+ "280": {
+  "character_design_id": 280,
+  "character_design_name": "Virgo",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 9,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8391
+ },
+ "281": {
+  "character_design_id": 281,
+  "character_design_name": "Ophiuchus",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 9,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10436
+ },
+ "282": {
+  "character_design_id": 282,
+  "character_design_name": "Cheng the Red",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 6,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9303
+ },
+ "283": {
+  "character_design_id": 283,
+  "character_design_name": "Bonnie Blacktooth",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 6,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9306
+ },
+ "284": {
+  "character_design_id": 284,
+  "character_design_name": "Mabel Mayhem",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 6,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9305
+ },
+ "285": {
+  "character_design_id": 285,
+  "character_design_name": "Burt the Terrible",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 6,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9904
+ },
+ "286": {
+  "character_design_id": 286,
+  "character_design_name": "Kevin Kruel",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 6,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9304
+ },
+ "287": {
+  "character_design_id": 287,
+  "character_design_name": "Awful Alex",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 6,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9302
+ },
+ "288": {
+  "character_design_id": 288,
+  "character_design_name": "Dracorpse",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 23,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9363
+ },
+ "289": {
+  "character_design_id": 289,
+  "character_design_name": "Infected Victoria",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10704
+ },
+ "290": {
+  "character_design_id": 290,
+  "character_design_name": "Infected Trey",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10678
+ },
+ "291": {
+  "character_design_id": 291,
+  "character_design_name": "Female Citizen",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10691
+ },
+ "292": {
+  "character_design_id": 292,
+  "character_design_name": "Male Civilian",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10665
+ },
+ "293": {
+  "character_design_id": 293,
+  "character_design_name": "Scorpio",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 9,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8389
+ },
+ "294": {
+  "character_design_id": 294,
+  "character_design_name": "Deadeye Diana",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 7,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10759
+ },
+ "295": {
+  "character_design_id": 295,
+  "character_design_name": "Cross-eyed Mary",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 7,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10761
+ },
+ "296": {
+  "character_design_id": 296,
+  "character_design_name": "'Saucy' Maguire",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 7,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10763
+ },
+ "297": {
+  "character_design_id": 297,
+  "character_design_name": "Whats-his-name",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 7,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10760
+ },
+ "299": {
+  "character_design_id": 299,
+  "character_design_name": "Handsome Michael",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 7,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10758
+ },
+ "300": {
+  "character_design_id": 300,
+  "character_design_name": "Infected Drakian",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 31,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10871
+ },
+ "301": {
+  "character_design_id": 301,
+  "character_design_name": "Tom no.3",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 7,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10762
+ },
+ "302": {
+  "character_design_id": 302,
+  "character_design_name": "Infected Drakian Clone",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 31,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10871
+ },
+ "303": {
+  "character_design_id": 303,
+  "character_design_name": "Alley Cat Zombie",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 3,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10887
+ },
+ "304": {
+  "character_design_id": 304,
+  "character_design_name": "Drogon",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 31,
+  "min_ship_level": 1,
+  "profile_sprite_id": 11117
+ },
+ "305": {
+  "character_design_id": 305,
+  "character_design_name": "Fixer Silvertongue",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 8,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10947
+ },
+ "306": {
+  "character_design_id": 306,
+  "character_design_name": "Katie-8 'Hammerhead'",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 8,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10948
+ },
+ "307": {
+  "character_design_id": 307,
+  "character_design_name": "Sally Smelter",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 8,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10949
+ },
+ "308": {
+  "character_design_id": 308,
+  "character_design_name": "Vit the Idiot",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 8,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10944
+ },
+ "309": {
+  "character_design_id": 309,
+  "character_design_name": "Serial25 - Bookworm",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 8,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10945
+ },
+ "310": {
+  "character_design_id": 310,
+  "character_design_name": "Jacob-57a",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 8,
+  "min_ship_level": 1,
+  "profile_sprite_id": 10946
+ },
+ "311": {
+  "character_design_id": 311,
+  "character_design_name": "Mad Jackson",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 11215
+ },
+ "312": {
+  "character_design_id": 312,
+  "character_design_name": "Gray Conductor",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 13,
+  "min_ship_level": 1,
+  "profile_sprite_id": 19341
+ },
+ "313": {
+  "character_design_id": 313,
+  "character_design_name": "Snow Joe",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 22,
+  "min_ship_level": 1,
+  "profile_sprite_id": 11216
+ },
+ "314": {
+  "character_design_id": 314,
+  "character_design_name": "Leela",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 13,
+  "min_ship_level": 1,
+  "profile_sprite_id": 11243
+ },
+ "315": {
+  "character_design_id": 315,
+  "character_design_name": "Gray Virtuoso",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 13,
+  "min_ship_level": 1,
+  "profile_sprite_id": 11220
+ },
+ "316": {
+  "character_design_id": 316,
+  "character_design_name": "Dr Mew",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 3,
+  "min_ship_level": 1,
+  "profile_sprite_id": 11278
+ },
+ "318": {
+  "character_design_id": 318,
+  "character_design_name": "Ardent Stardancer",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 15,
+  "min_ship_level": 1,
+  "profile_sprite_id": 11291
+ },
+ "319": {
+  "character_design_id": 319,
+  "character_design_name": "Ardent Starhuntress",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 15,
+  "min_ship_level": 1,
+  "profile_sprite_id": 11268
+ },
+ "320": {
+  "character_design_id": 320,
+  "character_design_name": "Miss Santa",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 22,
+  "min_ship_level": 1,
+  "profile_sprite_id": 11338
+ },
+ "321": {
+  "character_design_id": 321,
+  "character_design_name": "Server Eric",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 11336
+ },
+ "322": {
+  "character_design_id": 322,
+  "character_design_name": "Capricorn",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 9,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8384
+ },
+ "323": {
+  "character_design_id": 323,
+  "character_design_name": "Harmony Dragon",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 21,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12258
+ },
+ "324": {
+  "character_design_id": 324,
+  "character_design_name": "Aquarius",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 9,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8381
+ },
+ "325": {
+  "character_design_id": 325,
+  "character_design_name": "Draki Soldier",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 31,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12007
+ },
+ "326": {
+  "character_design_id": 326,
+  "character_design_name": "Pisces",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 9,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8388
+ },
+ "327": {
+  "character_design_id": 327,
+  "character_design_name": "Wandering Spirit",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 23,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12286
+ },
+ "328": {
+  "character_design_id": 328,
+  "character_design_name": "Ancestral Spirit",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 23,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12271
+ },
+ "329": {
+  "character_design_id": 329,
+  "character_design_name": "Ichigo",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 32,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12249
+ },
+ "330": {
+  "character_design_id": 330,
+  "character_design_name": "Aries",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 9,
+  "min_ship_level": 1,
+  "profile_sprite_id": 8382
+ },
+ "331": {
+  "character_design_id": 331,
+  "character_design_name": "Mangrove",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 21,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12350
+ },
+ "332": {
+  "character_design_id": 332,
+  "character_design_name": "Cypress",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 21,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12351
+ },
+ "333": {
+  "character_design_id": 333,
+  "character_design_name": "Papyrus",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 21,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12352
+ },
+ "334": {
+  "character_design_id": 334,
+  "character_design_name": "Timber",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 5,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12368
+ },
+ "335": {
+  "character_design_id": 335,
+  "character_design_name": "Itsura",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12422
+ },
+ "336": {
+  "character_design_id": 336,
+  "character_design_name": "Infected Qtarian",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 14879
+ },
+ "337": {
+  "character_design_id": 337,
+  "character_design_name": "Bliss",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12435
+ },
+ "338": {
+  "character_design_id": 338,
+  "character_design_name": "Zongzi-Man",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 23,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12617
+ },
+ "339": {
+  "character_design_id": 339,
+  "character_design_name": "Zongzi Droid",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16114
+ },
+ "340": {
+  "character_design_id": 340,
+  "character_design_name": "Xeon",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 15,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12746
+ },
+ "342": {
+  "character_design_id": 342,
+  "character_design_name": "Western Crow",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12766
+ },
+ "343": {
+  "character_design_id": 343,
+  "character_design_name": "Princess Vega",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 16,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12826
+ },
+ "344": {
+  "character_design_id": 344,
+  "character_design_name": "Altair",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 16,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12825
+ },
+ "345": {
+  "character_design_id": 345,
+  "character_design_name": "Sherry",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12871
+ },
+ "346": {
+  "character_design_id": 346,
+  "character_design_name": "Snowie",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 27,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12972
+ },
+ "347": {
+  "character_design_id": 347,
+  "character_design_name": "Commodore Firenz",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 7,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12541
+ },
+ "348": {
+  "character_design_id": 348,
+  "character_design_name": "Galactic Sprite",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 25,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12987
+ },
+ "349": {
+  "character_design_id": 349,
+  "character_design_name": "Loong",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13014
+ },
+ "350": {
+  "character_design_id": 350,
+  "character_design_name": "Galactic Alchemist",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "SetFire",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13000
+ },
+ "351": {
+  "character_design_id": 351,
+  "character_design_name": "Namith",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 14,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13047
+ },
+ "352": {
+  "character_design_id": 352,
+  "character_design_name": "Countess Miyoko",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "SetFire",
+  "collection_design_id": 6,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13064
+ },
+ "353": {
+  "character_design_id": 353,
+  "character_design_name": "Ghostly Holo-Droid",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16115
+ },
+ "354": {
+  "character_design_id": 354,
+  "character_design_name": "Alibaba",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13138
+ },
+ "355": {
+  "character_design_id": 355,
+  "character_design_name": "Turkey Hero",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 5,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13199
+ },
+ "356": {
+  "character_design_id": 356,
+  "character_design_name": "Cyber Duck",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13221
+ },
+ "357": {
+  "character_design_id": 357,
+  "character_design_name": "Galactic Snow Maiden",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 14577
+ },
+ "358": {
+  "character_design_id": 358,
+  "character_design_name": "Rudolph",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 22,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13255
+ },
+ "359": {
+  "character_design_id": 359,
+  "character_design_name": "Glitch",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13303
+ },
+ "361": {
+  "character_design_id": 361,
+  "character_design_name": "Meng Huo",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 2,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13380
+ },
+ "362": {
+  "character_design_id": 362,
+  "character_design_name": "Xiahou Dun",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 2,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13367
+ },
+ "363": {
+  "character_design_id": 363,
+  "character_design_name": "Ma Chao",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 2,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13393
+ },
+ "364": {
+  "character_design_id": 364,
+  "character_design_name": "Cupid Trooper",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13811
+ },
+ "365": {
+  "character_design_id": 365,
+  "character_design_name": "Big Boom Cat",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 3,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13978
+ },
+ "366": {
+  "character_design_id": 366,
+  "character_design_name": "Steamy Aleks",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "ProtectRoom",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13824
+ },
+ "367": {
+  "character_design_id": 367,
+  "character_design_name": "Tom Alpha",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "Invulnerability",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13798
+ },
+ "368": {
+  "character_design_id": 368,
+  "character_design_name": "Mermaid",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 21,
+  "min_ship_level": 1,
+  "profile_sprite_id": 14033
+ },
+ "369": {
+  "character_design_id": 369,
+  "character_design_name": "Infected Federation",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12056
+ },
+ "370": {
+  "character_design_id": 370,
+  "character_design_name": "Infected Pirate",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12056
+ },
+ "371": {
+  "character_design_id": 371,
+  "character_design_name": "Mad Admiral",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12040
+ },
+ "372": {
+  "character_design_id": 372,
+  "character_design_name": "Infected Swallow",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "Bloodlust",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12336
+ },
+ "373": {
+  "character_design_id": 373,
+  "character_design_name": "Err////jjjdz111",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12395
+ },
+ "374": {
+  "character_design_id": 374,
+  "character_design_name": "Galaxy Bob",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 14409
+ },
+ "375": {
+  "character_design_id": 375,
+  "character_design_name": "Nezha",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "Bloodlust",
+  "collection_design_id": 25,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13650
+ },
+ "376": {
+  "character_design_id": 376,
+  "character_design_name": "Zongzi-Woman",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 23,
+  "min_ship_level": 1,
+  "profile_sprite_id": 12617
+ },
+ "377": {
+  "character_design_id": 377,
+  "character_design_name": "Drama Llama",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 14610
+ },
+ "378": {
+  "character_design_id": 378,
+  "character_design_name": "Pagan Burger",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 32,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15034
+ },
+ "381": {
+  "character_design_id": 381,
+  "character_design_name": "TechBarr the Unwashed",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "ProtectRoom",
+  "collection_design_id": 25,
+  "min_ship_level": 1,
+  "profile_sprite_id": 14836
+ },
+ "382": {
+  "character_design_id": 382,
+  "character_design_name": "Legatus Abel",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "Bloodlust",
+  "collection_design_id": 15,
+  "min_ship_level": 1,
+  "profile_sprite_id": 14810
+ },
+ "383": {
+  "character_design_id": 383,
+  "character_design_name": "The Conjoint Archon",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "ProtectRoom",
+  "collection_design_id": 13,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15078
+ },
+ "384": {
+  "character_design_id": 384,
+  "character_design_name": "C.P.U.",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "ProtectRoom",
+  "collection_design_id": 10,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15047
+ },
+ "385": {
+  "character_design_id": 385,
+  "character_design_name": "Admiral Snek",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 10,
+  "min_ship_level": 1,
+  "profile_sprite_id": 14758
+ },
+ "386": {
+  "character_design_id": 386,
+  "character_design_name": "Jon St Jon",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Bloodlust",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 14797
+ },
+ "387": {
+  "character_design_id": 387,
+  "character_design_name": "Phongril",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Invulnerability",
+  "collection_design_id": 21,
+  "min_ship_level": 1,
+  "profile_sprite_id": 14784
+ },
+ "388": {
+  "character_design_id": 388,
+  "character_design_name": "Jack O'Lantern",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 23,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15128
+ },
+ "389": {
+  "character_design_id": 389,
+  "character_design_name": "Medical Droid VI",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 40,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5506
+ },
+ "390": {
+  "character_design_id": 390,
+  "character_design_name": "Defender Droid VI",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4635
+ },
+ "391": {
+  "character_design_id": 391,
+  "character_design_name": "Assault Droid VI",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5243
+ },
+ "392": {
+  "character_design_id": 392,
+  "character_design_name": "Polaran Pilgrim",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "ProtectRoom",
+  "collection_design_id": 28,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15245
+ },
+ "393": {
+  "character_design_id": 393,
+  "character_design_name": "Ming-Ye the Murderous",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 6,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15258
+ },
+ "394": {
+  "character_design_id": 394,
+  "character_design_name": "Sir Leadfoot",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 6,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15259
+ },
+ "395": {
+  "character_design_id": 395,
+  "character_design_name": "Baroness 'Bottle' Billie",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 6,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15260
+ },
+ "396": {
+  "character_design_id": 396,
+  "character_design_name": "Major Rust",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 7,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15256
+ },
+ "397": {
+  "character_design_id": 397,
+  "character_design_name": "Lieutenant Bellows",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 7,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15255
+ },
+ "398": {
+  "character_design_id": 398,
+  "character_design_name": "1st engineer Tully",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 7,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15257
+ },
+ "399": {
+  "character_design_id": 399,
+  "character_design_name": "Eight-finger Pria",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 8,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15263
+ },
+ "400": {
+  "character_design_id": 400,
+  "character_design_name": "Drone436_Spark",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 8,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15262
+ },
+ "401": {
+  "character_design_id": 401,
+  "character_design_name": "Vedran-12e 'Dogfighter'",
+  "rarity": "Elite",
+  "star": 2,
+  "special_ability_type": null,
+  "collection_design_id": 8,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15261
+ },
+ "402": {
+  "character_design_id": 402,
+  "character_design_name": "The Red Baron",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15591
+ },
+ "403": {
+  "character_design_id": 403,
+  "character_design_name": "Jack",
+  "rarity": "Unique",
+  "star": 3,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15210
+ },
+ "404": {
+  "character_design_id": 404,
+  "character_design_name": "Ghostly Charles",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "Invulnerability",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15223
+ },
+ "405": {
+  "character_design_id": 405,
+  "character_design_name": "Penny",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "ProtectRoom",
+  "collection_design_id": 5,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15236
+ },
+ "406": {
+  "character_design_id": 406,
+  "character_design_name": "Admiral Yi",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 26,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15612
+ },
+ "407": {
+  "character_design_id": 407,
+  "character_design_name": "Hong Gil-Dong",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "ProtectRoom",
+  "collection_design_id": 26,
+  "min_ship_level": 1,
+  "profile_sprite_id": 14849
+ },
+ "408": {
+  "character_design_id": 408,
+  "character_design_name": "Yi Hwang",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 26,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15605
+ },
+ "409": {
+  "character_design_id": 409,
+  "character_design_name": "King Sejong the Great",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 26,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15598
+ },
+ "410": {
+  "character_design_id": 410,
+  "character_design_name": "Lucky 15T",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "ProtectRoom",
+  "collection_design_id": 10,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15681
+ },
+ "411": {
+  "character_design_id": 411,
+  "character_design_name": "Delish",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 27,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16198
+ },
+ "412": {
+  "character_design_id": 412,
+  "character_design_name": "Bubbles",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Bloodlust",
+  "collection_design_id": 21,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16406
+ },
+ "413": {
+  "character_design_id": 413,
+  "character_design_name": "Octavius",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Bloodlust",
+  "collection_design_id": 21,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16413
+ },
+ "417": {
+  "character_design_id": 417,
+  "character_design_name": "RU5-7Y",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "SetFire",
+  "collection_design_id": 10,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16382
+ },
+ "423": {
+  "character_design_id": 423,
+  "character_design_name": "Savyserver",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 10,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16390
+ },
+ "424": {
+  "character_design_id": 424,
+  "character_design_name": "Android 47",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 10,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16397
+ },
+ "425": {
+  "character_design_id": 425,
+  "character_design_name": "Drakodroid",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 10,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16404
+ },
+ "426": {
+  "character_design_id": 426,
+  "character_design_name": "Brito-Bot",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16512
+ },
+ "427": {
+  "character_design_id": 427,
+  "character_design_name": "Brito-Tank",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 28,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16491
+ },
+ "428": {
+  "character_design_id": 428,
+  "character_design_name": "Washingtron",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 28,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16375
+ },
+ "429": {
+  "character_design_id": 429,
+  "character_design_name": "Honest Abe",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 28,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16368
+ },
+ "431": {
+  "character_design_id": 431,
+  "character_design_name": "Riverwind",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 21,
+  "min_ship_level": 1,
+  "profile_sprite_id": 14823
+ },
+ "432": {
+  "character_design_id": 432,
+  "character_design_name": "Saboteur Pianist",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 24,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16589
+ },
+ "433": {
+  "character_design_id": 433,
+  "character_design_name": "Ember Empress",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "FireWalk",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 14771
+ },
+ "434": {
+  "character_design_id": 434,
+  "character_design_name": "Mitto",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "Bloodlust",
+  "collection_design_id": 24,
+  "min_ship_level": 1,
+  "profile_sprite_id": 14865
+ },
+ "435": {
+  "character_design_id": 435,
+  "character_design_name": "Galactic Succubus",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 25,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16588
+ },
+ "436": {
+  "character_design_id": 436,
+  "character_design_name": "Universe Will",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "Invulnerability",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16596
+ },
+ "437": {
+  "character_design_id": 437,
+  "character_design_name": "Brightvoid Vector",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 25,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16570
+ },
+ "438": {
+  "character_design_id": 438,
+  "character_design_name": "Olympian Pagan Burger",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 32,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16671
+ },
+ "439": {
+  "character_design_id": 439,
+  "character_design_name": "Olympian Mcdonalds",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 32,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16664
+ },
+ "440": {
+  "character_design_id": 440,
+  "character_design_name": "Infecteddy",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 25,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16726
+ },
+ "441": {
+  "character_design_id": 441,
+  "character_design_name": "Arbiter Crystal",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 25,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16719
+ },
+ "446": {
+  "character_design_id": 446,
+  "character_design_name": "Moon Mariner",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 29,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16834
+ },
+ "447": {
+  "character_design_id": 447,
+  "character_design_name": "Civilian Pilot",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16854
+ },
+ "448": {
+  "character_design_id": 448,
+  "character_design_name": "Saturn Mariner",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 29,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16863
+ },
+ "449": {
+  "character_design_id": 449,
+  "character_design_name": "Floozey",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 25,
+  "min_ship_level": 1,
+  "profile_sprite_id": 17065
+ },
+ "450": {
+  "character_design_id": 450,
+  "character_design_name": "Slimes MacKenzie",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "ProtectRoom",
+  "collection_design_id": 25,
+  "min_ship_level": 1,
+  "profile_sprite_id": 17039
+ },
+ "451": {
+  "character_design_id": 451,
+  "character_design_name": "Orynch",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 22,
+  "min_ship_level": 1,
+  "profile_sprite_id": 17132
+ },
+ "452": {
+  "character_design_id": 452,
+  "character_design_name": "Krampus",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "FireWalk",
+  "collection_design_id": 22,
+  "min_ship_level": 1,
+  "profile_sprite_id": 17125
+ },
+ "453": {
+  "character_design_id": 453,
+  "character_design_name": "Cortex",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 25,
+  "min_ship_level": 1,
+  "profile_sprite_id": 17574
+ },
+ "454": {
+  "character_design_id": 454,
+  "character_design_name": "The Switcher",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "Bloodlust",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 17577
+ },
+ "455": {
+  "character_design_id": 455,
+  "character_design_name": "Flopsy",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 27,
+  "min_ship_level": 1,
+  "profile_sprite_id": 17740
+ },
+ "456": {
+  "character_design_id": 456,
+  "character_design_name": "Visiri Hammerhead",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 14,
+  "min_ship_level": 1,
+  "profile_sprite_id": 17757
+ },
+ "457": {
+  "character_design_id": 457,
+  "character_design_name": "Gray Swarmlord",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 13,
+  "min_ship_level": 1,
+  "profile_sprite_id": 17857
+ },
+ "458": {
+  "character_design_id": 458,
+  "character_design_name": "Explorer Brenda",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "ProtectRoom",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 17919
+ },
+ "459": {
+  "character_design_id": 459,
+  "character_design_name": "Bounty-Brito",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 28,
+  "min_ship_level": 1,
+  "profile_sprite_id": 18057
+ },
+ "460": {
+  "character_design_id": 460,
+  "character_design_name": "John Atoms",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 28,
+  "min_ship_level": 1,
+  "profile_sprite_id": 18064
+ },
+ "461": {
+  "character_design_id": 461,
+  "character_design_name": "Apex",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "ProtectRoom",
+  "collection_design_id": 13,
+  "min_ship_level": 1,
+  "profile_sprite_id": 18082
+ },
+ "462": {
+  "character_design_id": 462,
+  "character_design_name": "Bastet",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 3,
+  "min_ship_level": 1,
+  "profile_sprite_id": 18118
+ },
+ "463": {
+  "character_design_id": 463,
+  "character_design_name": "Sunscream",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 10,
+  "min_ship_level": 1,
+  "profile_sprite_id": 18203
+ },
+ "464": {
+  "character_design_id": 464,
+  "character_design_name": "Mercury Mariner",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "Invulnerability",
+  "collection_design_id": 29,
+  "min_ship_level": 1,
+  "profile_sprite_id": 18231
+ },
+ "465": {
+  "character_design_id": 465,
+  "character_design_name": "Jester",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 18260
+ },
+ "466": {
+  "character_design_id": 466,
+  "character_design_name": "Magellan",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 18345
+ },
+ "467": {
+  "character_design_id": 467,
+  "character_design_name": "Galactic Referee",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Invulnerability",
+  "collection_design_id": 32,
+  "min_ship_level": 1,
+  "profile_sprite_id": 18351
+ },
+ "468": {
+  "character_design_id": 468,
+  "character_design_name": "Frosty",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 22,
+  "min_ship_level": 1,
+  "profile_sprite_id": 18458
+ },
+ "469": {
+  "character_design_id": 469,
+  "character_design_name": "Thanksgiving Hero",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 13199
+ },
+ "470": {
+  "character_design_id": 470,
+  "character_design_name": "Thanksgiving Pilgrim",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 15245
+ },
+ "471": {
+  "character_design_id": 471,
+  "character_design_name": "Myo",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Invulnerability",
+  "collection_design_id": 25,
+  "min_ship_level": 1,
+  "profile_sprite_id": 19286
+ },
+ "472": {
+  "character_design_id": 472,
+  "character_design_name": "Admiral Venus",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "ProtectRoom",
+  "collection_design_id": 32,
+  "min_ship_level": 1,
+  "profile_sprite_id": 19417
+ },
+ "473": {
+  "character_design_id": 473,
+  "character_design_name": "Tylord",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "Bloodlust",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 19463
+ },
+ "474": {
+  "character_design_id": 474,
+  "character_design_name": "Ursa Major",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "Invulnerability",
+  "collection_design_id": 9,
+  "min_ship_level": 1,
+  "profile_sprite_id": 19470
+ },
+ "475": {
+  "character_design_id": 475,
+  "character_design_name": "Flora",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 19521
+ },
+ "476": {
+  "character_design_id": 476,
+  "character_design_name": "Bug Hunter",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 19747
+ },
+ "477": {
+  "character_design_id": 477,
+  "character_design_name": "Black Beard",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "SetFire",
+  "collection_design_id": 6,
+  "min_ship_level": 1,
+  "profile_sprite_id": 19750
+ },
+ "478": {
+  "character_design_id": 478,
+  "character_design_name": "Buckaroo",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 19918
+ },
+ "479": {
+  "character_design_id": 479,
+  "character_design_name": "Innkeeper",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 19955
+ },
+ "480": {
+  "character_design_id": 480,
+  "character_design_name": "Zork",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 4,
+  "min_ship_level": 1,
+  "profile_sprite_id": 20010
+ },
+ "481": {
+  "character_design_id": 481,
+  "character_design_name": "Mars Mariner",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 29,
+  "min_ship_level": 1,
+  "profile_sprite_id": 20071
+ },
+ "482": {
+  "character_design_id": 482,
+  "character_design_name": "Dark Matter Diver",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 21,
+  "min_ship_level": 1,
+  "profile_sprite_id": 20200
+ },
+ "483": {
+  "character_design_id": 483,
+  "character_design_name": "Smokey Katzinski",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "ProtectRoom",
+  "collection_design_id": 3,
+  "min_ship_level": 1,
+  "profile_sprite_id": 20138
+ },
+ "486": {
+  "character_design_id": 486,
+  "character_design_name": "Nova 5",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 10,
+  "min_ship_level": 1,
+  "profile_sprite_id": 20156
+ },
+ "487": {
+  "character_design_id": 487,
+  "character_design_name": "Beti Yeti",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 20229
+ },
+ "488": {
+  "character_design_id": 488,
+  "character_design_name": "Noah",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 1,
+  "min_ship_level": 1,
+  "profile_sprite_id": 20824
+ },
+ "489": {
+  "character_design_id": 489,
+  "character_design_name": "Draco Knight",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 20859
+ },
+ "490": {
+  "character_design_id": 490,
+  "character_design_name": "HUM-T",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 27,
+  "min_ship_level": 1,
+  "profile_sprite_id": 21058
+ },
+ "491": {
+  "character_design_id": 491,
+  "character_design_name": "Basketborg",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 32,
+  "min_ship_level": 1,
+  "profile_sprite_id": 21215
+ },
+ "492": {
+  "character_design_id": 492,
+  "character_design_name": "Rainbow Giant Slime",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 23,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2898
+ },
+ "493": {
+  "character_design_id": 493,
+  "character_design_name": "Rainbow Mecha",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 10,
+  "min_ship_level": 1,
+  "profile_sprite_id": 3010
+ },
+ "494": {
+  "character_design_id": 494,
+  "character_design_name": "Rainbow Rocky",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 25,
+  "min_ship_level": 1,
+  "profile_sprite_id": 2850
+ },
+ "495": {
+  "character_design_id": 495,
+  "character_design_name": "Rainbow Ardent Templar",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 15,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9475
+ },
+ "496": {
+  "character_design_id": 496,
+  "character_design_name": "Fat Boy",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "ProtectRoom",
+  "collection_design_id": 4,
+  "min_ship_level": 1,
+  "profile_sprite_id": 21483
+ },
+ "497": {
+  "character_design_id": 497,
+  "character_design_name": "Steady Dozerbelt",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 28,
+  "min_ship_level": 1,
+  "profile_sprite_id": 21632
+ },
+ "498": {
+  "character_design_id": 498,
+  "character_design_name": "Paul Voltaire",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 32,
+  "min_ship_level": 1,
+  "profile_sprite_id": 21644
+ },
+ "501": {
+  "character_design_id": 501,
+  "character_design_name": "Sportsman Ronny",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 32,
+  "min_ship_level": 1,
+  "profile_sprite_id": 21695
+ },
+ "502": {
+  "character_design_id": 502,
+  "character_design_name": "Sportsman Baller",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 32,
+  "min_ship_level": 1,
+  "profile_sprite_id": 21688
+ },
+ "503": {
+  "character_design_id": 503,
+  "character_design_name": "Billy Lee",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 21840
+ },
+ "504": {
+  "character_design_id": 504,
+  "character_design_name": "Jimmy Lee",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Bloodlust",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 21841
+ },
+ "505": {
+  "character_design_id": 505,
+  "character_design_name": "Marian",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 21854
+ },
+ "506": {
+  "character_design_id": 506,
+  "character_design_name": "Abobo",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Bloodlust",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 21855
+ },
+ "507": {
+  "character_design_id": 507,
+  "character_design_name": "Widow",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 23,
+  "min_ship_level": 1,
+  "profile_sprite_id": 22052
+ },
+ "508": {
+  "character_design_id": 508,
+  "character_design_name": "Jupiter Mariner",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 29,
+  "min_ship_level": 1,
+  "profile_sprite_id": 22565
+ },
+ "509": {
+  "character_design_id": 509,
+  "character_design_name": "Palikittus",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 3,
+  "min_ship_level": 1,
+  "profile_sprite_id": 23106
+ },
+ "510": {
+  "character_design_id": 510,
+  "character_design_name": "Polaran Pioneer",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 28,
+  "min_ship_level": 1,
+  "profile_sprite_id": 23075
+ },
+ "511": {
+  "character_design_id": 511,
+  "character_design_name": "Dreadpine",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 22,
+  "min_ship_level": 1,
+  "profile_sprite_id": 23560
+ },
+ "512": {
+  "character_design_id": 512,
+  "character_design_name": "Franklin",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Bloodlust",
+  "collection_design_id": 5,
+  "min_ship_level": 1,
+  "profile_sprite_id": 23966
+ },
+ "513": {
+  "character_design_id": 513,
+  "character_design_name": "White Death",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Bloodlust",
+  "collection_design_id": 27,
+  "min_ship_level": 1,
+  "profile_sprite_id": 24631
+ },
+ "514": {
+  "character_design_id": 514,
+  "character_design_name": "Green Shirt",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 35,
+  "min_ship_level": 1,
+  "profile_sprite_id": 24570
+ },
+ "515": {
+  "character_design_id": 515,
+  "character_design_name": "Blue Shirt",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 35,
+  "min_ship_level": 1,
+  "profile_sprite_id": 24562
+ },
+ "516": {
+  "character_design_id": 516,
+  "character_design_name": "Purple Shirted Eye Stabber",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 35,
+  "min_ship_level": 1,
+  "profile_sprite_id": 24583
+ },
+ "517": {
+  "character_design_id": 517,
+  "character_design_name": "Ted Bear",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "SetFire",
+  "collection_design_id": 35,
+  "min_ship_level": 1,
+  "profile_sprite_id": 24584
+ },
+ "518": {
+  "character_design_id": 518,
+  "character_design_name": "Chip Chapley",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 35,
+  "min_ship_level": 1,
+  "profile_sprite_id": 24563
+ },
+ "519": {
+  "character_design_id": 519,
+  "character_design_name": "Captain Pegbutt",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 35,
+  "min_ship_level": 1,
+  "profile_sprite_id": 24549
+ },
+ "520": {
+  "character_design_id": 520,
+  "character_design_name": "Lunk",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 35,
+  "min_ship_level": 1,
+  "profile_sprite_id": 24550
+ },
+ "521": {
+  "character_design_id": 521,
+  "character_design_name": "Shark Rad",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 35,
+  "min_ship_level": 1,
+  "profile_sprite_id": 24548
+ },
+ "522": {
+  "character_design_id": 522,
+  "character_design_name": "Goatman",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 32,
+  "min_ship_level": 1,
+  "profile_sprite_id": 26690
+ },
+ "523": {
+  "character_design_id": 523,
+  "character_design_name": "Rainbow Mistycball",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 9444
+ },
+ "524": {
+  "character_design_id": 524,
+  "character_design_name": "Rainbow Ryzen",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4634
+ },
+ "525": {
+  "character_design_id": 525,
+  "character_design_name": "Daliah",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 25,
+  "min_ship_level": 1,
+  "profile_sprite_id": 26789
+ },
+ "527": {
+  "character_design_id": 527,
+  "character_design_name": "Hank",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 4,
+  "min_ship_level": 1,
+  "profile_sprite_id": 27831
+ },
+ "528": {
+  "character_design_id": 528,
+  "character_design_name": "Venus Mariner",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "ProtectRoom",
+  "collection_design_id": 29,
+  "min_ship_level": 1,
+  "profile_sprite_id": 27838
+ },
+ "529": {
+  "character_design_id": 529,
+  "character_design_name": "Question Hound",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSelfHp",
+  "collection_design_id": 36,
+  "min_ship_level": 1,
+  "profile_sprite_id": 27966
+ },
+ "530": {
+  "character_design_id": 530,
+  "character_design_name": "Mort",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 36,
+  "min_ship_level": 1,
+  "profile_sprite_id": 28001
+ },
+ "531": {
+  "character_design_id": 531,
+  "character_design_name": "Billie the Fox",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Bloodlust",
+  "collection_design_id": 36,
+  "min_ship_level": 1,
+  "profile_sprite_id": 27980
+ },
+ "532": {
+  "character_design_id": 532,
+  "character_design_name": "Tammy",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "SetFire",
+  "collection_design_id": 36,
+  "min_ship_level": 1,
+  "profile_sprite_id": 27994
+ },
+ "533": {
+  "character_design_id": 533,
+  "character_design_name": "Cool Frog",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 36,
+  "min_ship_level": 1,
+  "profile_sprite_id": 27973
+ },
+ "534": {
+  "character_design_id": 534,
+  "character_design_name": "Ima Devil",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 36,
+  "min_ship_level": 1,
+  "profile_sprite_id": 27987
+ },
+ "535": {
+  "character_design_id": 535,
+  "character_design_name": "Spike Spiegel",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "Bloodlust",
+  "collection_design_id": 37,
+  "min_ship_level": 1,
+  "profile_sprite_id": 27956
+ },
+ "536": {
+  "character_design_id": 536,
+  "character_design_name": "Jet Black",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 37,
+  "min_ship_level": 1,
+  "profile_sprite_id": 27958
+ },
+ "537": {
+  "character_design_id": 537,
+  "character_design_name": "Ed",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 37,
+  "min_ship_level": 1,
+  "profile_sprite_id": 27959
+ },
+ "538": {
+  "character_design_id": 538,
+  "character_design_name": "Faye Valentine",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 37,
+  "min_ship_level": 1,
+  "profile_sprite_id": 27957
+ },
+ "540": {
+  "character_design_id": 540,
+  "character_design_name": "Station Medical Droid",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 40,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5506
+ },
+ "541": {
+  "character_design_id": 541,
+  "character_design_name": "Station Defender Droid",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4635
+ },
+ "542": {
+  "character_design_id": 542,
+  "character_design_name": "Nikola Tesla",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 24,
+  "min_ship_level": 1,
+  "profile_sprite_id": 28320
+ },
+ "543": {
+  "character_design_id": 543,
+  "character_design_name": "Motoko Kusanagi",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 34,
+  "min_ship_level": 1,
+  "profile_sprite_id": 29993
+ },
+ "544": {
+  "character_design_id": 544,
+  "character_design_name": "Daisuke Aramaki",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 34,
+  "min_ship_level": 1,
+  "profile_sprite_id": 30021
+ },
+ "545": {
+  "character_design_id": 545,
+  "character_design_name": "Batou",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 34,
+  "min_ship_level": 1,
+  "profile_sprite_id": 30000
+ },
+ "546": {
+  "character_design_id": 546,
+  "character_design_name": "Tachikoma",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 34,
+  "min_ship_level": 1,
+  "profile_sprite_id": 30028
+ },
+ "547": {
+  "character_design_id": 547,
+  "character_design_name": "Purin Esaki",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DeductReload",
+  "collection_design_id": 34,
+  "min_ship_level": 1,
+  "profile_sprite_id": 30014
+ },
+ "548": {
+  "character_design_id": 548,
+  "character_design_name": "Togusa",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 34,
+  "min_ship_level": 1,
+  "profile_sprite_id": 30007
+ },
+ "549": {
+  "character_design_id": 549,
+  "character_design_name": "Kitty Kultist",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 3,
+  "min_ship_level": 1,
+  "profile_sprite_id": 30115
+ },
+ "550": {
+  "character_design_id": 550,
+  "character_design_name": "Creeping Death",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 25,
+  "min_ship_level": 1,
+  "profile_sprite_id": 32662
+ },
+ "551": {
+  "character_design_id": 551,
+  "character_design_name": "Medical Droid VII",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 40,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5506
+ },
+ "552": {
+  "character_design_id": 552,
+  "character_design_name": "Defender Droid VII",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4635
+ },
+ "553": {
+  "character_design_id": 553,
+  "character_design_name": "Assault Droid VII",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "DamageToRoom",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 5243
+ },
+ "554": {
+  "character_design_id": 554,
+  "character_design_name": "Repair Droid I",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33609
+ },
+ "555": {
+  "character_design_id": 555,
+  "character_design_name": "Repair Droid II",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33609
+ },
+ "556": {
+  "character_design_id": 556,
+  "character_design_name": "Repair Droid III",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "HealRoomHp",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33609
+ },
+ "557": {
+  "character_design_id": 557,
+  "character_design_name": "Assassin Droid I",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "PoisonCrew",
+  "collection_design_id": 41,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33611
+ },
+ "558": {
+  "character_design_id": 558,
+  "character_design_name": "Assassin Droid II",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "PoisonCrew",
+  "collection_design_id": 41,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33611
+ },
+ "559": {
+  "character_design_id": 559,
+  "character_design_name": "Assassin Droid III",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "PoisonCrew",
+  "collection_design_id": 41,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33611
+ },
+ "560": {
+  "character_design_id": 560,
+  "character_design_name": "Kamikaze Droid I",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "SelfDestruct",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33610
+ },
+ "561": {
+  "character_design_id": 561,
+  "character_design_name": "Kamikaze Droid II",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "SelfDestruct",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33610
+ },
+ "562": {
+  "character_design_id": 562,
+  "character_design_name": "Kamikaze Droid III",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": "SelfDestruct",
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33610
+ },
+ "563": {
+  "character_design_id": 563,
+  "character_design_name": "Rainbow Civilian Pilot",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 30,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16854
+ },
+ "564": {
+  "character_design_id": 564,
+  "character_design_name": "Rainbow Saboteur Pianist",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 24,
+  "min_ship_level": 1,
+  "profile_sprite_id": 16589
+ },
+ "565": {
+  "character_design_id": 565,
+  "character_design_name": "Rainbow Snow Joe",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 22,
+  "min_ship_level": 1,
+  "profile_sprite_id": 11216
+ },
+ "566": {
+  "character_design_id": 566,
+  "character_design_name": "Rainbow Hairdresser",
+  "rarity": "Epic",
+  "star": 4,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 24,
+  "min_ship_level": 1,
+  "profile_sprite_id": 4816
+ },
+ "567": {
+  "character_design_id": 567,
+  "character_design_name": "Delois",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 5,
+  "min_ship_level": 1,
+  "profile_sprite_id": 32928
+ },
+ "568": {
+  "character_design_id": 568,
+  "character_design_name": "Powerful Poku",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 38,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33268
+ },
+ "569": {
+  "character_design_id": 569,
+  "character_design_name": "Poku",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Invulnerability",
+  "collection_design_id": 38,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33269
+ },
+ "570": {
+  "character_design_id": 570,
+  "character_design_name": "Piko",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 38,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33267
+ },
+ "571": {
+  "character_design_id": 571,
+  "character_design_name": "Bread",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "HealSameRoomCharacters",
+  "collection_design_id": 38,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33264
+ },
+ "572": {
+  "character_design_id": 572,
+  "character_design_name": "Birb",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 38,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33263
+ },
+ "573": {
+  "character_design_id": 573,
+  "character_design_name": "Kojo",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 38,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33265
+ },
+ "574": {
+  "character_design_id": 574,
+  "character_design_name": "Mimi",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 38,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33266
+ },
+ "575": {
+  "character_design_id": 575,
+  "character_design_name": "Autonomous Jefferson",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 28,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33325
+ },
+ "576": {
+  "character_design_id": 576,
+  "character_design_name": "Lady Penelope",
+  "rarity": "Legendary",
+  "star": 7,
+  "special_ability_type": "ProtectRoom",
+  "collection_design_id": 39,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33446
+ },
+ "577": {
+  "character_design_id": 577,
+  "character_design_name": "Brains",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 39,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33447
+ },
+ "578": {
+  "character_design_id": 578,
+  "character_design_name": "The Hood",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 39,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33448
+ },
+ "579": {
+  "character_design_id": 579,
+  "character_design_name": "Scott Tracy",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 39,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33449
+ },
+ "580": {
+  "character_design_id": 580,
+  "character_design_name": "Virgil Tracy",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 39,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33450
+ },
+ "581": {
+  "character_design_id": 581,
+  "character_design_name": "Alan Tracy",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToCurrentEnemy",
+  "collection_design_id": 39,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33451
+ },
+ "582": {
+  "character_design_id": 582,
+  "character_design_name": "Mighty Atom",
+  "rarity": "Common",
+  "star": 1,
+  "special_ability_type": null,
+  "collection_design_id": 0,
+  "min_ship_level": 1,
+  "profile_sprite_id": 33486
+ },
+ "583": {
+  "character_design_id": 583,
+  "character_design_name": "Neptune Mariner",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 29,
+  "min_ship_level": 1,
+  "profile_sprite_id": 34158
+ },
+ "584": {
+  "character_design_id": 584,
+  "character_design_name": "Grimly",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 10,
+  "min_ship_level": 1,
+  "profile_sprite_id": 34196
+ },
+ "585": {
+  "character_design_id": 585,
+  "character_design_name": "Pontianak",
+  "rarity": "Hero",
+  "star": 5,
+  "special_ability_type": "Freeze",
+  "collection_design_id": 23,
+  "min_ship_level": 1,
+  "profile_sprite_id": 34257
+ },
+ "586": {
+  "character_design_id": 586,
+  "character_design_name": "Shambu",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "AddReload",
+  "collection_design_id": 21,
+  "min_ship_level": 1,
+  "profile_sprite_id": 34480
+ },
+ "587": {
+  "character_design_id": 587,
+  "character_design_name": "Silly Santa",
+  "rarity": "Special",
+  "star": 6,
+  "special_ability_type": "DamageToSameRoomCharacters",
+  "collection_design_id": 35,
+  "min_ship_level": 1,
+  "profile_sprite_id": 34549
+ }
+}

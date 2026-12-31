@@ -1,0 +1,1315 @@
+{
+  "title": "萌新 10 级流派选择",
+  "source": "整理自文档《萌新10级流派选择》",
+  "note": "「我的船员」中的库存数量会用于计算各流派的成型进度；未匹配到图鉴的角色（如部分昵称、借人）单独列出，不计入进度。",
+  "transitional_recs": {
+    "common_4star": [
+      {
+        "design_id": 272,
+        "name": "神秘球",
+        "reason": "4星真神，科技人，超高科技 + 冰冻技能，可以用到毕业，非必要无需替换（作为材料也很好）"
+      },
+      {
+        "design_id": 405,
+        "name": "佩妮",
+        "reason": "静电科技人，部分流派后期毕业角色，短时间静电很好用，作为材料也不错"
+      },
+      {
+        "design_id": 447,
+        "name": "平民飞行员",
+        "reason": "4星超强导航人，作为材料也不错"
+      },
+      {
+        "design_id": 192,
+        "name": "凯拉",
+        "reason": "4星导航人，作为材料也很不错"
+      }
+    ],
+    "common_5star": [
+      {
+        "design_id": 355,
+        "name": "火鸡英雄（5★跑修过渡）",
+        "reason": "萌新5星过渡只推荐这一个：顶级跑修、基础2速，是7星跑修「猩猩」（金刚）的合成材料；没有装备的过渡期可用"
+      },
+      {
+        "design_id": 365,
+        "name": "大炸猫",
+        "reason": "5星最强导航人：高额导航 + 加速技能，能和电盾猫凑成复活羁绊，可以用到毕业"
+      },
+      {
+        "design_id": 483,
+        "name": "斯莫基·卡辛斯基（电盾猫）",
+        "reason": "5星强力静电导航人：静电短、导航高，可以和大炸猫凑成复活羁绊，可用到毕业"
+      }
+    ],
+    "by_build": {
+      "feijipao": [
+        {
+          "design_id": 461,
+          "name": "顶尖",
+          "reason": "很好的静电武器人，同时也是很好的材料"
+        },
+        {
+          "design_id": 154,
+          "name": "莱洛什（理发师）",
+          "reason": "后期凑羁绊可用；练到 50 能力后全武器（文档未提供图鉴对应）"
+        }
+      ],
+      "feiji_daodan": [
+        {
+          "design_id": 366,
+          "name": "亚历山大",
+          "reason": "很好的引擎人，同时也是很好的材料"
+        },
+        {
+          "design_id": 321,
+          "name": "埃瑞克",
+          "reason": "很好的引擎人，同时也是很好的材料"
+        }
+      ]
+    }
+  },
+  "builds": [
+    {
+      "id": "feijipao",
+      "name": "飞机炮",
+      "stage": "10级过渡",
+      "tag": "过渡流派",
+      "summary": "初入 10 级可选的三种过渡流派之一，以机库 + 无人机库 + 电浆/激光输出为主。14 级后可转型为「航母」或「极限炮」。",
+      "room": "机库（出拦截者，后期导航人多了可以出捍卫者），无人机库（两碎盾三棱镜），两电浆，一红镭射，两光束，大盾，护盾电池，机器人（黄色急修机器人），一导弹室（射燃烧）。如果有煤电（每日商店刷），可以再加一拦截门或者虫族机器人（每日商店刷）。",
+      "requirements": [],
+      "notes": "过渡 4 星：莱洛什（后期凑羁绊可用）、顶尖；全流派通用过渡 4 星见下方推荐。",
+      "rec_build_key": "feijipao"
+    },
+    {
+      "id": "feiji_daodan",
+      "name": "飞机导弹",
+      "stage": "10级过渡",
+      "tag": "过渡流派",
+      "summary": "初入 10 级可选的三种过渡流派之一，以机库 + 无人机库（爆弹）+ 大小导弹室输出为主。14 级后可不转型，或转型为「导弹航母」「披萨」。",
+      "room": "机库（弹射飞机），无人机库（爆弹），两大导弹室，两小导弹室，机器人（黄色急修机器人），大盾，护盾电池，两大引擎，一拦截门。如果有煤电（每日商店刷），可以再加一拦截门或者虫族机器人（每日商店刷）。",
+      "requirements": [],
+      "notes": "过渡 4 星：亚历山大、埃瑞克；全流派通用过渡 4 星见下方推荐。",
+      "rec_build_key": "feiji_daodan"
+    },
+    {
+      "id": "feijipao_chuan",
+      "name": "飞机炮传",
+      "stage": "10级过渡",
+      "tag": "过渡流派",
+      "summary": "初入 10 级可选的三种过渡流派之一，在飞机炮基础上加入传送室。14 级后可转型为「极限炮传」「航母极限炮传」「飞机极限炮传」。",
+      "room": "机库（出拦截者，后期导航人多了可以换捍卫者），无人机库（两碎盾三棱镜），两电浆，一红雷射，两光束，大盾，护盾电池，传送室，机器人（黄色急修机器人）。如果有煤电（每日商店刷），可以再加一拦截门或者虫族机器人（每日商店刷）。",
+      "requirements": [],
+      "notes": "过渡 4 星与飞机炮相同（莱洛什、顶尖）；全流派通用过渡 4 星见下方推荐。",
+      "rec_build_key": "feijipao"
+    },
+    {
+      "id": "hangmu",
+      "name": "航母",
+      "stage": "14级转型",
+      "parent": "飞机炮",
+      "tag": "飞机炮 → 航母",
+      "summary": "主打把飞机堆起来轰死对面，发育简单。",
+      "cons": "攻击节奏较慢，遇到防空特别强的飞机难以堆叠。",
+      "requirements": [
+        {
+          "role": "跑修",
+          "total": 4,
+          "items": [
+            {
+              "name": "猩猩（金刚）",
+              "design_id": 147,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "role": "导航人",
+          "total": 20,
+          "items": [
+            {
+              "name": "静电猫（电盾猫）",
+              "design_id": 483,
+              "count": 1
+            },
+            {
+              "name": "冰冻七星导航人（迪洛伊斯）",
+              "design_id": 567,
+              "count": 4
+            },
+            {
+              "name": "大炸猫",
+              "design_id": 365,
+              "count": 11
+            },
+            {
+              "name": "导航船长",
+              "design_id": 40,
+              "count": 1
+            },
+            {
+              "name": "任意导航人（借）",
+              "design_id": null,
+              "count": 3,
+              "note": "借"
+            }
+          ]
+        },
+        {
+          "role": "武器人",
+          "total": 4,
+          "items": [
+            {
+              "name": "米托",
+              "design_id": 434,
+              "count": 3
+            },
+            {
+              "name": "钢琴家（破败钢琴家）",
+              "design_id": 432,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "role": "科技人",
+          "total": 5,
+          "items": [
+            {
+              "name": "鸭子（赛博鸭）",
+              "design_id": 356,
+              "count": 2
+            },
+            {
+              "name": "Brie",
+              "design_id": 144,
+              "count": 1
+            },
+            {
+              "name": "神秘球（可替换）",
+              "design_id": 272,
+              "count": 2,
+              "note": "可替换"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jixianpao",
+      "name": "极限炮",
+      "stage": "14级转型",
+      "parent": "飞机炮",
+      "tag": "飞机炮 → 极限炮",
+      "summary": "氪金投入较大，主要用绝对的数值轰死对面。",
+      "cons": "装备太贵了。",
+      "requirements": [
+        {
+          "role": "跑修",
+          "total": 5,
+          "items": [
+            {
+              "name": "猩猩（金刚）",
+              "design_id": 147,
+              "count": 5
+            }
+          ]
+        },
+        {
+          "role": "导航人",
+          "total": 7,
+          "items": [
+            {
+              "name": "冰冻七星导航人（迪洛伊斯）",
+              "design_id": 567,
+              "count": 2
+            },
+            {
+              "name": "电盾猫（斯莫基·卡辛斯基）",
+              "design_id": 483,
+              "count": 1
+            },
+            {
+              "name": "大炸猫",
+              "design_id": 365,
+              "count": 3
+            },
+            {
+              "name": "导航船长",
+              "design_id": 40,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "role": "武器人",
+          "total": 18,
+          "items": [
+            {
+              "name": "tca（联合执政官）",
+              "design_id": 383,
+              "count": 2
+            },
+            {
+              "name": "艾尔帕克",
+              "design_id": 161,
+              "count": 4,
+              "note": "5星大雨人或者钢琴家也不错"
+            },
+            {
+              "name": "莱洛什（理发师）",
+              "design_id": 154,
+              "count": 2
+            },
+            {
+              "name": "钢琴家（破败钢琴家）",
+              "design_id": 432,
+              "count": 1
+            },
+            {
+              "name": "米托",
+              "design_id": 434,
+              "count": 2
+            },
+            {
+              "name": "魅魔（银河魅魔）",
+              "design_id": 435,
+              "count": 3
+            },
+            {
+              "name": "雪女（银河雪女）",
+              "design_id": 357,
+              "count": 4,
+              "note": "其中3个人要借"
+            }
+          ]
+        },
+        {
+          "role": "科技人",
+          "total": 3,
+          "items": [
+            {
+              "name": "神秘球（可替换）",
+              "design_id": 272,
+              "count": 2,
+              "note": "可替换"
+            },
+            {
+              "name": "tca（联合执政官）",
+              "design_id": 383,
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daodan_hangmu",
+      "name": "导弹航母",
+      "stage": "14级转型",
+      "parent": "飞机导弹",
+      "tag": "飞机导弹 → 导弹航母",
+      "summary": "主飞机，用射导弹的飞机轰死对面。",
+      "cons": "攻击节奏较慢，遇到防空特别强的飞机难以堆叠。",
+      "requirements": [
+        {
+          "role": "跑修",
+          "total": 5,
+          "items": [
+            {
+              "name": "猩猩（金刚）",
+              "design_id": 147,
+              "count": 5
+            }
+          ]
+        },
+        {
+          "role": "引擎人",
+          "total": 12,
+          "items": [
+            {
+              "name": "小鹿（鹿道夫）",
+              "design_id": 358,
+              "count": 3
+            },
+            {
+              "name": "伊娃",
+              "design_id": 117,
+              "count": 6
+            },
+            {
+              "name": "熊猫（熊·猫）",
+              "design_id": 223,
+              "count": 1,
+              "note": "攒鸽子可白嫖"
+            },
+            {
+              "name": "土星（土星水手，可替换）",
+              "design_id": 448,
+              "count": 2,
+              "note": "可替换"
+            }
+          ]
+        },
+        {
+          "role": "导航人",
+          "total": 11,
+          "items": [
+            {
+              "name": "冰冻七星导航人（迪洛伊斯）",
+              "design_id": 567,
+              "count": 2
+            },
+            {
+              "name": "电盾猫（斯莫基·卡辛斯基）",
+              "design_id": 483,
+              "count": 1
+            },
+            {
+              "name": "机械天龙人",
+              "design_id": 425,
+              "count": 1
+            },
+            {
+              "name": "大炸猫",
+              "design_id": 365,
+              "count": 6
+            },
+            {
+              "name": "导航船长",
+              "design_id": 40,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "role": "科技人",
+          "total": 5,
+          "items": [
+            {
+              "name": "cpu（C.P.U.）",
+              "design_id": 384,
+              "count": 1
+            },
+            {
+              "name": "蛇上将",
+              "design_id": 385,
+              "count": 1
+            },
+            {
+              "name": "神秘球（可替换）",
+              "design_id": 272,
+              "count": 2,
+              "note": "可替换"
+            },
+            {
+              "name": "鸭子（赛博鸭）",
+              "design_id": 356,
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feiji_daodan_14",
+      "name": "飞机导弹（不转型）",
+      "stage": "14级转型",
+      "parent": "飞机导弹",
+      "tag": "飞机导弹 → 不转型",
+      "summary": "主动暴力红白输出轰死对面，或者改成清人 AI 和对面打后期。",
+      "cons": "合人期太漫长了。",
+      "requirements": [
+        {
+          "role": "跑修",
+          "total": 4,
+          "items": [
+            {
+              "name": "猩猩（金刚）",
+              "design_id": 147,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "role": "导航",
+          "total": 8,
+          "items": [
+            {
+              "name": "大炸猫（含借1）",
+              "design_id": 365,
+              "count": 3
+            },
+            {
+              "name": "机械天龙人",
+              "design_id": 425,
+              "count": 1
+            },
+            {
+              "name": "电盾猫（斯莫基·卡辛斯基）",
+              "design_id": 483,
+              "count": 1
+            },
+            {
+              "name": "导航船长",
+              "design_id": 40,
+              "count": 1
+            },
+            {
+              "name": "7星导航人（迪洛伊斯最佳）",
+              "design_id": 567,
+              "count": 1
+            },
+            {
+              "name": "任意导航人（借）",
+              "design_id": null,
+              "count": 1,
+              "note": "借"
+            }
+          ]
+        },
+        {
+          "role": "引擎",
+          "total": 16,
+          "items": [
+            {
+              "name": "伊娃（含借1）",
+              "design_id": 117,
+              "count": 8
+            },
+            {
+              "name": "银河精灵",
+              "design_id": 348,
+              "count": 4
+            },
+            {
+              "name": "熊猫（熊·猫）（可替换）",
+              "design_id": 223,
+              "count": 1,
+              "note": "可替换"
+            },
+            {
+              "name": "土星水手（可替换）",
+              "design_id": 448,
+              "count": 3,
+              "note": "可替换"
+            }
+          ]
+        },
+        {
+          "role": "科技人",
+          "total": 5,
+          "items": [
+            {
+              "name": "蛇上将",
+              "design_id": 385,
+              "count": 1
+            },
+            {
+              "name": "cpu（C.P.U.）",
+              "design_id": 384,
+              "count": 1
+            },
+            {
+              "name": "赛博鸭",
+              "design_id": 356,
+              "count": 3
+            }
+          ]
+        }
+      ],
+      "notes": "导航：借一个大炸猫、一个任意导航人（7星导航人最佳）。引擎：借一个伊娃；熊猫和土星水手可以替换。"
+    },
+    {
+      "id": "pisa",
+      "name": "披萨",
+      "stage": "14级转型",
+      "parent": "飞机导弹",
+      "tag": "飞机导弹 → 披萨",
+      "summary": "搭配多种多样，多种不同房间组合达成超强效果。",
+      "cons": "非常非常非常吃 AI 水平，萌新勿入。",
+      "requirements": [],
+      "notes": "人物搭配：无固定搭配——每种披萨都是作者独特的，人物搭配看个人。"
+    },
+    {
+      "id": "feiji_jixianpao_chuan",
+      "name": "飞机极限炮传",
+      "stage": "14级转型",
+      "parent": "飞机炮传",
+      "tag": "飞机炮传 → 极限战",
+      "summary": "通过传人实现破坏护盾、超武、隐身等重要房间，或者跑拆干扰、开窗，方便自己在开局爆发期秒杀对面。",
+      "cons": "部分强力炮传传的人需要氪金。",
+      "requirements": [
+        {
+          "role": "跑修",
+          "total": 3,
+          "items": [
+            {
+              "name": "猩猩（金刚）",
+              "design_id": 147,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "role": "导航",
+          "total": 6,
+          "items": [
+            {
+              "name": "大炸猫",
+              "design_id": 365,
+              "count": 3
+            },
+            {
+              "name": "冰冻七星导航人（迪洛伊斯）",
+              "design_id": 567,
+              "count": 1
+            },
+            {
+              "name": "电盾猫（斯莫基·卡辛斯基）",
+              "design_id": 483,
+              "count": 1
+            },
+            {
+              "name": "导航船长",
+              "design_id": 40,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "role": "武器",
+          "total": 17,
+          "items": [
+            {
+              "name": "魅魔（银河魅魔）",
+              "design_id": 435,
+              "count": 6,
+              "note": "3百速3纯武器"
+            },
+            {
+              "name": "莱洛什（理发师）",
+              "design_id": 154,
+              "count": 1,
+              "note": "纯武器"
+            },
+            {
+              "name": "米托",
+              "design_id": 434,
+              "count": 2
+            },
+            {
+              "name": "钢琴家（破败钢琴家）",
+              "design_id": 432,
+              "count": 1
+            },
+            {
+              "name": "tca（联合执政官）",
+              "design_id": 383,
+              "count": 1
+            },
+            {
+              "name": "莉莉丝",
+              "design_id": 270,
+              "count": 1
+            },
+            {
+              "name": "雪女（银河雪女）",
+              "design_id": 357,
+              "count": 2
+            },
+            {
+              "name": "艾尔帕克",
+              "design_id": 161,
+              "count": 3,
+              "note": "5星武器大雨人或者钢琴家也不错"
+            }
+          ]
+        },
+        {
+          "role": "科技",
+          "total": 2,
+          "items": [
+            {
+              "name": "赛博鸭",
+              "design_id": 356,
+              "count": 1,
+              "note": "百速"
+            },
+            {
+              "name": "Brie",
+              "design_id": 144,
+              "count": 1,
+              "note": "纯科技"
+            }
+          ]
+        },
+        {
+          "role": "传的人",
+          "total": 6,
+          "items": [
+            {
+              "name": "传人（多种搭配 6 选 1，见下方方案）",
+              "design_id": null,
+              "count": 6,
+              "note": "看方案"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "title": "传的人 · 6 名（多种搭配，任选其一）",
+          "options": [
+            {
+              "label": "第一种",
+              "items": [
+                {
+                  "name": "白银（白银剑圣）",
+                  "design_id": 110,
+                  "count": 1
+                },
+                {
+                  "name": "至强",
+                  "design_id": 340,
+                  "count": 1,
+                  "note": "可鸽子换"
+                },
+                {
+                  "name": "火女（银河炼金术士）",
+                  "design_id": 350,
+                  "count": 3
+                }
+              ]
+            },
+            {
+              "label": "第二种",
+              "items": [
+                {
+                  "name": "动画团队船员 ×5",
+                  "design_id": null,
+                  "count": 5,
+                  "note": "从「动画」团队中选 5 名不同船员（触发神风队效果）——未指定具体船员"
+                }
+              ]
+            },
+            {
+              "label": "第三种",
+              "items": [
+                {
+                  "name": "七夕·维加公主（织女）",
+                  "design_id": 343,
+                  "count": 1,
+                  "note": "七夕限定（氪金）"
+                },
+                {
+                  "name": "七夕·牵牛星（牛郎）",
+                  "design_id": 344,
+                  "count": 1,
+                  "note": "七夕限定（氪金）"
+                },
+                {
+                  "name": "白银（白银剑圣）",
+                  "design_id": 110,
+                  "count": 1
+                },
+                {
+                  "name": "至强",
+                  "design_id": 340,
+                  "count": 1,
+                  "note": "可鸽子换"
+                },
+                {
+                  "name": "火女（银河炼金术士）",
+                  "design_id": 350,
+                  "count": 1
+                }
+              ]
+            },
+            {
+              "label": "第四种",
+              "items": [
+                {
+                  "name": "圣诞团队船员 ×5",
+                  "design_id": null,
+                  "count": 5,
+                  "note": "从「圣诞节特遣队」团队中选 5 名不同船员——未指定具体船员"
+                }
+              ]
+            },
+            {
+              "label": "第五种",
+              "items": [
+                {
+                  "name": "攻壳·荒牧大辅",
+                  "design_id": 544,
+                  "count": 1,
+                  "note": "公安9课（攻壳联动，氪金绝版）"
+                },
+                {
+                  "name": "攻壳·巴特",
+                  "design_id": 545,
+                  "count": 1,
+                  "note": "公安9课（攻壳联动，氪金绝版）"
+                },
+                {
+                  "name": "攻壳·塔奇克马",
+                  "design_id": 546,
+                  "count": 1,
+                  "note": "公安9课（攻壳联动，氪金绝版）"
+                },
+                {
+                  "name": "攻壳·普林江崎",
+                  "design_id": 547,
+                  "count": 1,
+                  "note": "公安9课（攻壳联动，氪金绝版）"
+                },
+                {
+                  "name": "攻壳·陀古萨",
+                  "design_id": 548,
+                  "count": 1,
+                  "note": "公安9课（攻壳联动，氪金绝版）"
+                }
+              ]
+            },
+            {
+              "label": "第六种",
+              "items": [
+                {
+                  "name": "火女（银河炼金术士）",
+                  "design_id": 350,
+                  "count": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hangmu_jixianpao_chuan",
+      "name": "航母极限炮传",
+      "stage": "14级转型",
+      "parent": "飞机炮传",
+      "tag": "飞机炮传 → 极限战",
+      "summary": "在飞机极限炮传基础上，把 6 魅魔换成 6 大炸猫（3百速3纯武器）。",
+      "cons": "部分强力炮传传的人需要氪金。",
+      "requirements": [
+        {
+          "role": "跑修",
+          "total": 3,
+          "items": [
+            {
+              "name": "猩猩（金刚）",
+              "design_id": 147,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "role": "导航",
+          "total": 6,
+          "items": [
+            {
+              "name": "大炸猫",
+              "design_id": 365,
+              "count": 3
+            },
+            {
+              "name": "冰冻七星导航人（迪洛伊斯）",
+              "design_id": 567,
+              "count": 1
+            },
+            {
+              "name": "电盾猫（斯莫基·卡辛斯基）",
+              "design_id": 483,
+              "count": 1
+            },
+            {
+              "name": "导航船长",
+              "design_id": 40,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "role": "武器",
+          "total": 17,
+          "items": [
+            {
+              "name": "大炸猫（3百速3纯武器）",
+              "design_id": 365,
+              "count": 6,
+              "note": "上述的6魅魔换成6大炸猫"
+            },
+            {
+              "name": "莱洛什（理发师）",
+              "design_id": 154,
+              "count": 1,
+              "note": "纯武器"
+            },
+            {
+              "name": "米托",
+              "design_id": 434,
+              "count": 2
+            },
+            {
+              "name": "钢琴家（破败钢琴家）",
+              "design_id": 432,
+              "count": 1
+            },
+            {
+              "name": "tca（联合执政官）",
+              "design_id": 383,
+              "count": 1
+            },
+            {
+              "name": "莉莉丝",
+              "design_id": 270,
+              "count": 1
+            },
+            {
+              "name": "雪女（银河雪女）",
+              "design_id": 357,
+              "count": 2
+            },
+            {
+              "name": "艾尔帕克",
+              "design_id": 161,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "role": "科技",
+          "total": 2,
+          "items": [
+            {
+              "name": "赛博鸭",
+              "design_id": 356,
+              "count": 1,
+              "note": "百速"
+            },
+            {
+              "name": "Brie",
+              "design_id": 144,
+              "count": 1,
+              "note": "纯科技"
+            }
+          ]
+        },
+        {
+          "role": "传的人",
+          "total": 6,
+          "items": [
+            {
+              "name": "传人（多种搭配 6 选 1，见下方方案）",
+              "design_id": null,
+              "count": 6,
+              "note": "看方案"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "title": "传的人 · 6 名（多种搭配，任选其一）",
+          "options": [
+            {
+              "label": "第一种",
+              "items": [
+                {
+                  "name": "白银（白银剑圣）",
+                  "design_id": 110,
+                  "count": 1
+                },
+                {
+                  "name": "至强",
+                  "design_id": 340,
+                  "count": 1,
+                  "note": "可鸽子换"
+                },
+                {
+                  "name": "火女（银河炼金术士）",
+                  "design_id": 350,
+                  "count": 3
+                }
+              ]
+            },
+            {
+              "label": "第二种",
+              "items": [
+                {
+                  "name": "动画团队船员 ×5",
+                  "design_id": null,
+                  "count": 5,
+                  "note": "从「动画」团队中选 5 名不同船员（触发神风队效果）——未指定具体船员"
+                }
+              ]
+            },
+            {
+              "label": "第三种",
+              "items": [
+                {
+                  "name": "七夕·维加公主（织女）",
+                  "design_id": 343,
+                  "count": 1,
+                  "note": "七夕限定（氪金）"
+                },
+                {
+                  "name": "七夕·牵牛星（牛郎）",
+                  "design_id": 344,
+                  "count": 1,
+                  "note": "七夕限定（氪金）"
+                },
+                {
+                  "name": "白银（白银剑圣）",
+                  "design_id": 110,
+                  "count": 1
+                },
+                {
+                  "name": "至强",
+                  "design_id": 340,
+                  "count": 1,
+                  "note": "可鸽子换"
+                },
+                {
+                  "name": "火女（银河炼金术士）",
+                  "design_id": 350,
+                  "count": 1
+                }
+              ]
+            },
+            {
+              "label": "第四种",
+              "items": [
+                {
+                  "name": "圣诞团队船员 ×5",
+                  "design_id": null,
+                  "count": 5,
+                  "note": "从「圣诞节特遣队」团队中选 5 名不同船员——未指定具体船员"
+                }
+              ]
+            },
+            {
+              "label": "第五种",
+              "items": [
+                {
+                  "name": "攻壳·荒牧大辅",
+                  "design_id": 544,
+                  "count": 1,
+                  "note": "公安9课（攻壳联动，氪金绝版）"
+                },
+                {
+                  "name": "攻壳·巴特",
+                  "design_id": 545,
+                  "count": 1,
+                  "note": "公安9课（攻壳联动，氪金绝版）"
+                },
+                {
+                  "name": "攻壳·塔奇克马",
+                  "design_id": 546,
+                  "count": 1,
+                  "note": "公安9课（攻壳联动，氪金绝版）"
+                },
+                {
+                  "name": "攻壳·普林江崎",
+                  "design_id": 547,
+                  "count": 1,
+                  "note": "公安9课（攻壳联动，氪金绝版）"
+                },
+                {
+                  "name": "攻壳·陀古萨",
+                  "design_id": 548,
+                  "count": 1,
+                  "note": "公安9课（攻壳联动，氪金绝版）"
+                }
+              ]
+            },
+            {
+              "label": "第六种",
+              "items": [
+                {
+                  "name": "火女（银河炼金术士）",
+                  "design_id": 350,
+                  "count": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jixianpao_chuan",
+      "name": "极限炮传",
+      "stage": "14级转型",
+      "parent": "飞机炮传",
+      "tag": "飞机炮传 → 极限战",
+      "summary": "在飞机极限炮传基础上，把 1 大炸猫、1 冰冻七星导航人换成「乐团 6 星科技人」和「蛇上将」。",
+      "cons": "部分强力炮传传的人需要氪金。",
+      "requirements": [
+        {
+          "role": "跑修",
+          "total": 3,
+          "items": [
+            {
+              "name": "猩猩（金刚）",
+              "design_id": 147,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "role": "导航",
+          "total": 4,
+          "items": [
+            {
+              "name": "大炸猫",
+              "design_id": 365,
+              "count": 2
+            },
+            {
+              "name": "电盾猫（斯莫基·卡辛斯基）",
+              "design_id": 483,
+              "count": 1
+            },
+            {
+              "name": "导航船长",
+              "design_id": 40,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "role": "武器",
+          "total": 17,
+          "items": [
+            {
+              "name": "魅魔（银河魅魔）",
+              "design_id": 435,
+              "count": 6,
+              "note": "3百速3纯武器"
+            },
+            {
+              "name": "莱洛什（理发师）",
+              "design_id": 154,
+              "count": 1,
+              "note": "纯武器"
+            },
+            {
+              "name": "米托",
+              "design_id": 434,
+              "count": 2
+            },
+            {
+              "name": "钢琴家（破败钢琴家）",
+              "design_id": 432,
+              "count": 1
+            },
+            {
+              "name": "tca（联合执政官）",
+              "design_id": 383,
+              "count": 1
+            },
+            {
+              "name": "莉莉丝",
+              "design_id": 270,
+              "count": 1
+            },
+            {
+              "name": "雪女（银河雪女）",
+              "design_id": 357,
+              "count": 2
+            },
+            {
+              "name": "艾尔帕克",
+              "design_id": 161,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "role": "科技",
+          "total": 4,
+          "items": [
+            {
+              "name": "赛博鸭",
+              "design_id": 356,
+              "count": 1,
+              "note": "百速"
+            },
+            {
+              "name": "Brie",
+              "design_id": 144,
+              "count": 1,
+              "note": "纯科技"
+            },
+            {
+              "name": "乐团 6 星科技人（尼古拉·特斯拉）",
+              "design_id": 542,
+              "count": 1,
+              "note": "35美刀"
+            },
+            {
+              "name": "蛇上将",
+              "design_id": 385,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "role": "传的人",
+          "total": 6,
+          "items": [
+            {
+              "name": "传人（多种搭配 6 选 1，见下方方案）",
+              "design_id": null,
+              "count": 6,
+              "note": "看方案"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "title": "传的人 · 6 名（多种搭配，任选其一）",
+          "options": [
+            {
+              "label": "第一种",
+              "items": [
+                {
+                  "name": "白银（白银剑圣）",
+                  "design_id": 110,
+                  "count": 1
+                },
+                {
+                  "name": "至强",
+                  "design_id": 340,
+                  "count": 1,
+                  "note": "可鸽子换"
+                },
+                {
+                  "name": "火女（银河炼金术士）",
+                  "design_id": 350,
+                  "count": 3
+                }
+              ]
+            },
+            {
+              "label": "第二种",
+              "items": [
+                {
+                  "name": "动画团队船员 ×5",
+                  "design_id": null,
+                  "count": 5,
+                  "note": "从「动画」团队中选 5 名不同船员（触发神风队效果）——未指定具体船员"
+                }
+              ]
+            },
+            {
+              "label": "第三种",
+              "items": [
+                {
+                  "name": "七夕·维加公主（织女）",
+                  "design_id": 343,
+                  "count": 1,
+                  "note": "七夕限定（氪金）"
+                },
+                {
+                  "name": "七夕·牵牛星（牛郎）",
+                  "design_id": 344,
+                  "count": 1,
+                  "note": "七夕限定（氪金）"
+                },
+                {
+                  "name": "白银（白银剑圣）",
+                  "design_id": 110,
+                  "count": 1
+                },
+                {
+                  "name": "至强",
+                  "design_id": 340,
+                  "count": 1,
+                  "note": "可鸽子换"
+                },
+                {
+                  "name": "火女（银河炼金术士）",
+                  "design_id": 350,
+                  "count": 1
+                }
+              ]
+            },
+            {
+              "label": "第四种",
+              "items": [
+                {
+                  "name": "圣诞团队船员 ×5",
+                  "design_id": null,
+                  "count": 5,
+                  "note": "从「圣诞节特遣队」团队中选 5 名不同船员——未指定具体船员"
+                }
+              ]
+            },
+            {
+              "label": "第五种",
+              "items": [
+                {
+                  "name": "攻壳·荒牧大辅",
+                  "design_id": 544,
+                  "count": 1,
+                  "note": "公安9课（攻壳联动，氪金绝版）"
+                },
+                {
+                  "name": "攻壳·巴特",
+                  "design_id": 545,
+                  "count": 1,
+                  "note": "公安9课（攻壳联动，氪金绝版）"
+                },
+                {
+                  "name": "攻壳·塔奇克马",
+                  "design_id": 546,
+                  "count": 1,
+                  "note": "公安9课（攻壳联动，氪金绝版）"
+                },
+                {
+                  "name": "攻壳·普林江崎",
+                  "design_id": 547,
+                  "count": 1,
+                  "note": "公安9课（攻壳联动，氪金绝版）"
+                },
+                {
+                  "name": "攻壳·陀古萨",
+                  "design_id": 548,
+                  "count": 1,
+                  "note": "公安9课（攻壳联动，氪金绝版）"
+                }
+              ]
+            },
+            {
+              "label": "第六种",
+              "items": [
+                {
+                  "name": "火女（银河炼金术士）",
+                  "design_id": 350,
+                  "count": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dajianglin",
+      "name": "大降临",
+      "stage": "14级转型",
+      "parent": "飞机炮传",
+      "tag": "特殊流派",
+      "summary": "跳出三界之外不在五行之中，其名为大降临。人齐后自动稳联赛，AI 齐了后自动稳 6000，装备训练齐后自动稳 7000，可以极大地恶心敌人。",
+      "cons": "前中期究极无敌坐牢，好多降临角色都要氪金，训练和装备也要花很多很多钱（富哥肝帝专属）。",
+      "requirements": [],
+      "notes": "降临种类多种多样；人物搭配：问格斯 ⊙∀⊙！"
+    }
+  ]
+}
